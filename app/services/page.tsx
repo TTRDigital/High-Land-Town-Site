@@ -33,7 +33,7 @@ export default function ServicesPage() {
                 <p className="mt-2 text-ink-500">{c.tagline}</p>
                 <Link href={categoryPath(c)} className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-harbor-700 hover:underline">Overview <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
               </div>
-              <ul className="grid gap-3 sm:grid-cols-2 lg:col-span-8">
+              <ul className="grid content-start gap-3 sm:grid-cols-2 lg:col-span-8">
                 {servicesInCategory(c.slug).map((s) => (
                   <li key={s.slug}>
                     <Link href={servicePath(s)} className="flex h-full flex-col rounded-2xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:shadow-card">
@@ -53,7 +53,7 @@ export default function ServicesPage() {
                 <p className="mt-2 text-ink-500">{s.tagline}</p>
               </div>
               <div className="lg:col-span-8">
-                <Link href={servicePath(s)} className="flex h-full flex-col rounded-2xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:shadow-card">
+                <Link href={servicePath(s)} className="flex flex-col rounded-2xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:shadow-card">
                   <span className="text-ink-700">{s.intro}</span>
                   <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-harbor-700">Learn about {s.name} <ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
                 </Link>
