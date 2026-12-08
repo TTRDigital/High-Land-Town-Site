@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, serif;
+
+  --color-navy-900: #0b2e4a;
+  --color-navy-800: #0f3a5c;
+  --color-harbor-700: #12476e;
+  --color-harbor-600: #175d8f;
+  --color-harbor-500: #1f7ac2;
+  --color-harbor-100: #e3effa;
+  --color-harbor-50: #f1f7fd;
+  --color-leaf-700: #125c33;
+  --color-leaf-600: #177a43;
+  --color-leaf-500: #2aa660;
+  --color-leaf-100: #e3f4ea;
+  --color-leaf-50: #f0faf4;
+  --color-mist: #f4f8fa;
+  --color-sand-100: #f7f1e8;
+  --color-sand-200: #efe4d3;
+  --color-ink: #15202b;
+  --color-ink-700: #33434f;
+  --color-ink-500: #5b6b78;
+  --color-line: #dde5ec;
+  --color-star: #f5b300;
+
+  --radius-2xl: 1.25rem;
+  --shadow-card: 0 1px 2px rgb(11 46 74 / 0.06), 0 10px 30px -12px rgb(11 46 74 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(11 46 74 / 0.08), 0 20px 40px -16px rgb(11 46 74 / 0.28);
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-ink font-sans antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+
+  @media (max-width: 640px) {
+    body { font-size: 1rem; }
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display text-navy-900;
+    letter-spacing: -0.01em;
+    line-height: 1.12;
+  }
+}
+
+.prose-site :where(h2) { @apply mt-10 mb-3 text-2xl sm:text-3xl; }
+.prose-site :where(h3) { @apply mt-8 mb-2 text-xl sm:text-2xl; }
+.prose-site :where(p) { @apply my-4 text-ink-700; }
+.prose-site :where(ul) { @apply my-4 list-disc pl-6 text-ink-700; }
+.prose-site :where(li) { @apply my-1; }
+.prose-site :where(a) { @apply text-harbor-600 underline underline-offset-2 hover:text-harbor-500; }
+.prose-site :where(strong) { @apply text-ink; }
+
+:focus-visible {
+  outline: 3px solid var(--color-harbor-500);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Soft colored glows for dark sections: gradients are far cheaper to paint than large filter: blur() layers. */
+.hero-glow {
+  background:
+    radial-gradient(40rem 40rem at -10% -20%, rgb(31 122 194 / 0.35), transparent 60%),
+    radial-gradient(32rem 32rem at 105% 110%, rgb(42 166 96 / 0.22), transparent 60%);
+}
+
+/* FAQ accordion marker */
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+details[open] .faq-icon { transform: rotate(45deg); }

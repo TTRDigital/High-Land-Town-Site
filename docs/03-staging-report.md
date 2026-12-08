@@ -1,0 +1,50 @@
+# Highlandtown Dental Group – Staging Report
+
+**Status:** built and pushed on branch `claude/epic-keller-73kcju`. Not deployed yet: connect this repo to a Vercel project (preset: Next.js) and the staging URL (e.g. highlandtown-dental.vercel.app) goes live with `noindex` + `X-Robots-Tag` on every page.
+
+## What changed vs. the old site
+
+**Design**
+- New identity built from their own logo: harbor navy + leaf green, one warm sand band for the offer. Fraunces headings, Manrope body, both self-hosted (no Google Fonts requests).
+- Homepage in the agreed order: hero (H1, phone, Book Now, proof chips) → trust bar → 6 service cards → doctors → new-patient offer → before/after slider → insurance wall → testimonials → FAQ → map/hours/contact form → final CTA. Sticky header, sticky Call / Book bar on phones.
+- One service template for all 18 services: intro, "when would I need it", 4 benefits, step-by-step process, 3 FAQs, patient review (where the live site has one), related services, CTA. Four category hubs.
+- Real content only: 4 doctor portraits, 14 real before/after cases, 12 insurer logos, 10 real patient quotes from the live site. Nothing invented; gaps are labelled placeholders.
+
+**Speed (Lighthouse mobile, simulated slow 4G)**
+
+| | Live site (before) | Staging (after) | Launch state* |
+|---|---|---|---|
+| Performance | 82 | 90 (home) / 92 (service page) | 92 |
+| Accessibility | 90 | 100 | 100 |
+| Best practices | 75 | 100 | 100 |
+| SEO | 92 | 66 (noindex, by design) | 100 |
+| LCP | 2.3 s | 3.3 s simulated (0.2 s observed) | |
+| Total blocking time | 610 ms | 170 ms | |
+| CLS | 0.045 | 0 | |
+| Page weight | 702 KiB | 437 KiB | |
+
+\* Launch state = same build with `NEXT_PUBLIC_STAGING=false` and no `X-Robots-Tag`. Raw reports in `docs/lighthouse/`.
+Note: the simulated LCP is dominated by Next.js framework JavaScript in Lighthouse's model; the observed LCP on the built page is ~0.2 s. Vercel's CDN + Brotli will improve on the local gzip test server.
+
+**SEO fixes**
+- All 39 live URLs preserved with trailing slashes (`docs/pages.csv`); `/services-frame-2/` and `/category/uncategorized/` kept and 301'd.
+- Rewrote every title tag and meta description (the live site had ~17 descriptions with broken shortcodes like "in , ,").
+- Schema: `Dentist`/`LocalBusiness` with NAP, geo, hours, sameAs, aggregateRating and staff on every page; `FAQPage` on home and all service pages; `BreadcrumbList` on every inner page; `BlogPosting` on posts; `MedicalProcedure` on services.
+- Fixed wrong alt text (insurance logos were "Meet the Dr. Barekatain…"), fixed the Manda/Kim bios that referenced Dr. Barekatain, added Dr. Kim's full name (Kunhyung Kim, DMD, from their service pages).
+- Removed the per-page Google Maps iframe and GA iframe; map is click-to-load.
+- Skip link, focus styles, 44 px tap targets, WCAG AA contrast (green darkened to #177a43).
+
+## Where the placeholders are
+See README "Placeholders to replace at signing". Short version: `lib/site.ts` (Book Now link, patient forms), `components/GhlFormPlaceholder.tsx` (GHL form), `lib/data/insurance.ts` (offers), `lib/data/team.ts` (Dr. Nasserifar bio).
+
+## What we need from the practice to go live
+1. **Booking:** GoHighLevel booking link (or their Weave/NexHealth scheduler) and the GHL form embed.
+2. **Offers:** current new-patient, whitening and Invisalign offers with expiry dates (all published ones expired 8/31/2024).
+3. **Team:** Dr. Shanar Nasserifar's bio; confirm titles and credentials for all four providers; any hygienists to feature.
+4. **Gallery:** treatment type per before/after case (14 cases) and consent confirmation.
+5. **Patient forms:** real English and Spanish intake form links or PDFs.
+6. **Reviews:** Google Business Profile access (or place ID) for a live reviews embed; confirm the 4.8 / 822 figure.
+7. **Tracking:** GA4 property access (`G-82XJ64Q8YF`), any Google Ads / Meta pixel IDs, call-tracking number if used.
+8. **Media:** the two Vimeo videos (hero 1030139959, office tour 1024544062) if they own them; any additional office/team photos (current set is small and low-res).
+9. **Domain:** DNS access at launch, plus a 301 map confirmation (URLs are already identical).
+10. **Legal:** confirm privacy/cookie policy text and the "Your Privacy Choices" consent tool they want.
