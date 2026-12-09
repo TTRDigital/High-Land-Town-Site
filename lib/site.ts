@@ -15,7 +15,7 @@ export const links = {
 };
 
 /** Use a relative base so the static export works on any staging domain. */
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://highlandtown-dental.vercel.app";
+export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://high-land-town-site.vercel.app";
 
 /** Staging builds are noindex. Set NEXT_PUBLIC_STAGING=false at launch (and remove X-Robots-Tag from vercel.json). */
 export const isStaging = process.env.NEXT_PUBLIC_STAGING !== "false";

@@ -1,6 +1,6 @@
 # Highlandtown Dental Group – Staging Report
 
-**Status:** built and pushed on branch `claude/epic-keller-73kcju`. Not deployed yet: connect this repo to a Vercel project (preset: Next.js) and the staging URL (e.g. highlandtown-dental.vercel.app) goes live with `noindex` + `X-Robots-Tag` on every page.
+**Status:** live on staging at **https://high-land-town-site.vercel.app** (Vercel project `high-land-town-site`, team ttr15, production branch `claude/epic-keller-73kcju`). Verified 2026-12-09: all 39 inventoried URLs answer 200 (the two legacy URLs 308-redirect), `X-Robots-Tag: noindex, nofollow, noarchive` and the matching meta tag on every page, no failed requests or console errors at 1440 and 390, Lighthouse mobile on the live URL 98 / 100 / 100 / 66 (SEO 66 is the intended noindex). Screenshots: `docs/screenshots/live-staging-*.png`; report: `docs/lighthouse/live-staging-home-mobile.json`.
 
 ## Design revision (2026-12-09)
 The first build was restyled to match the two inspiration builds (Ideal Dental Solutions and Valencia Dentistry): Urbanist type, warm greige/off-white surfaces, a deep harbor-slate dark tone, full-bleed photo heros and bands, photo-led cards, a draggable before/after compare slider, a Google-review rail, a floating Call / Book / Directions pill on phones and the dark "Book your visit" footer band. Every URL, all facts and all placeholders are unchanged; see `docs/02-design-plan.md` for the token table and section order.
