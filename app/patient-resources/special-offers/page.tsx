@@ -18,7 +18,7 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Patient Resources", path: 
 export default function SpecialOffersPage() {
   return (
     <>
-      <PageHero eyebrow="Patients" title="Special offers" text="Looking to improve your smile but not sure you can afford it? Our promotions help you reach your smile goals at an affordable price." crumbs={crumbs} photo="garden" />
+      <PageHero eyebrow="Patients" title="Special offers" text="Looking to improve your smile but not sure you can afford it? Our promotions help you reach your smile goals at an affordable price." crumbs={crumbs} />
       <section className="section bg-offwhite">
         <div className="container-x">
           <ul className="grid gap-4 md:grid-cols-3">

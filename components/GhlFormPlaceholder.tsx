@@ -5,11 +5,12 @@ import { practice } from "@/lib/data";
  * Replace the inner <div> with the GHL embed <iframe> once the practice signs.
  * Used on: homepage contact section (compact) and /contact-us/ (full).
  */
-export function GhlFormPlaceholder({ compact = false }: { compact?: boolean }) {
+export function GhlFormPlaceholder({ compact = false, headingLevel = 3 }: { compact?: boolean; headingLevel?: 2 | 3 }) {
+  const H = headingLevel === 2 ? "h2" : "h3";
   const field = "mt-1 w-full rounded-md border border-grey-300 bg-white px-3 py-2.5 text-[0.95rem]";
   return (
     <div id="contact-form" className="rounded-lg border border-dashed border-grey-400 bg-offwhite/70 p-6 sm:p-8">
-      <h3 className="text-xl">Request an appointment</h3>
+      <H className="text-xl">Request an appointment</H>
       <p className="mt-1 text-sm text-grey-600">
         <strong className="text-ink-900">Placeholder:</strong> the GoHighLevel appointment form will be embedded here. Until then, call{" "}
         <a className="underline underline-offset-2 hover:text-ink-900" href={practice.phoneHref}>{practice.phone}</a>.

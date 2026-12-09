@@ -19,7 +19,7 @@ import { homepageFaqs, practice } from "@/lib/data";
 export const metadata: Metadata = pageMetadata({
   title: `Dentist Baltimore, MD | ${practice.name}`,
   description:
-    "Need a dentist Baltimore trusts? Modern, compassionate care in Highlandtown: cleanings, crowns, implants, Invisalign and same-day emergencies. Call 410-327-5488 or book online.",
+    "Need a dentist Baltimore trusts? Modern, compassionate care in Highlandtown: cleanings, crowns, implants, Invisalign, same-day emergencies. Call 410-327-5488.",
   path: "/",
 });
 
@@ -29,8 +29,11 @@ export default function HomePage() {
       <Hero />
       <Pillars />
       <PhotoBand
-        image="/images/office/banner-rowhouses.webp"
-        imageMobile="/images/office/banner-rowhouses-960.webp"
+        image="/images/office/firstvisit_photo1.webp"
+        width={2000}
+        height={2575}
+        alt="A Highlandtown Dental Group dentist treating a patient"
+        position="50% 20%"
         title="A new standard in Baltimore dentistry"
         text="It's not just about teeth. It's about the confidence a healthy smile gives you every day."
         cta="Schedule a consultation"

@@ -20,7 +20,7 @@ export function Doctors() {
           </div>
         </div>
         <div className="order-1 lg:order-2 lg:col-span-6">
-          <Image src={leadDentist.photo} alt={`Dr. ${leadDentist.name}, ${leadDentist.credentials}`} width={476} height={574} sizes="(min-width: 1024px) 560px, 100vw" className="aspect-[4/5] w-full rounded-lg object-cover object-top sm:aspect-[5/5]" />
+          <Image src={leadDentist.photo} alt={`Dr. ${leadDentist.name}, ${leadDentist.credentials}`} width={1200} height={1447} sizes="(min-width: 1024px) 560px, 100vw" className="aspect-[4/5] w-full rounded-lg object-cover object-top sm:aspect-[5/5]" />
         </div>
       </div>
       <div className="container-x border-t border-grey-300/70 py-10">
@@ -28,7 +28,7 @@ export function Doctors() {
         <ul className="grid gap-6 sm:grid-cols-3">
           {associates.map((d) => (
             <li key={d.slug} className="flex items-center gap-4">
-              <Image src={d.photo} alt="" width={96} height={116} className="h-16 w-16 rounded-full object-cover object-top" />
+              <Image src={d.photo} alt="" width={1200} height={1447} className="h-16 w-16 rounded-full object-cover object-top" />
               <div>
                 <p className="text-[0.95rem] text-ink-900">Dr. {d.name}{d.credentials ? `, ${d.credentials}` : ""}</p>
                 <p className="text-sm text-grey-600">{d.role}</p>

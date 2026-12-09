@@ -10,7 +10,7 @@ const steps = [
   { title: "3. Feel the Difference", text: "Our care doesn't end when you leave the chair. Routine visits keep your smile healthy for years." },
 ];
 
-/** Centered "Smile reimagined" CTA that fades into a three-step photo band. */
+/** Centered "Smile reimagined" CTA that fades into a three-step band over a photo of the practice's own team. */
 export function Steps() {
   return (
     <section className="relative isolate overflow-hidden bg-warm" aria-labelledby="steps-title">
@@ -20,12 +20,9 @@ export function Steps() {
         <Link href={links.book} className="mt-7 inline-flex items-center gap-2 rounded-md border border-ink-900/60 px-6 py-3 text-[0.95rem] font-medium text-ink-900 hover:bg-white/60">Schedule a Consultation <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
       </div>
       <div className="on-dark relative mt-12 sm:mt-16">
-        <picture className="absolute inset-0 -z-10">
-          <source media="(max-width: 768px)" srcSet="/images/office/banner-garden-960.webp" />
-          <Image src="/images/office/banner-garden.webp" alt="" width={1920} height={568} sizes="100vw" className="h-full w-full object-cover object-[50%_35%]" />
-        </picture>
-        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-warm via-slate-900/50 to-slate-900/90" aria-hidden="true" />
-        <ol className="container-x grid gap-8 pb-16 pt-40 sm:grid-cols-3 sm:gap-6 sm:pb-20 sm:pt-56">
+        <Image src="/images/office/faq_photo.webp" alt="" width={2000} height={2269} sizes="100vw" className="absolute inset-0 -z-10 h-full w-full object-cover object-[50%_30%]" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-warm via-slate-900/45 to-slate-900/90" aria-hidden="true" />
+        <ol className="container-x grid gap-8 pb-16 pt-44 sm:grid-cols-3 sm:gap-6 sm:pb-20 sm:pt-64">
           {steps.map((s, i) => (
             <li key={s.title} className={i === 1 ? "sm:mt-8" : i === 2 ? "sm:mt-16" : ""}>
               <h3 className="text-lg">{s.title}</h3>

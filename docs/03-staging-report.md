@@ -2,13 +2,16 @@
 
 **Status:** live on staging at **https://high-land-town-site.vercel.app** (Vercel project `high-land-town-site`, team ttr15, production branch `claude/epic-keller-73kcju`). Verified 2026-12-09: all 39 inventoried URLs answer 200 (the two legacy URLs 308-redirect), `X-Robots-Tag: noindex, nofollow, noarchive` and the matching meta tag on every page, no failed requests or console errors at 1440 and 390, Lighthouse mobile on the live URL 98 / 100 / 100 / 66 (SEO 66 is the intended noindex). Screenshots: `docs/screenshots/live-staging-*.png`; report: `docs/lighthouse/live-staging-home-mobile.json`.
 
+## Imagery revision (2026-12-09, later)
+All vendor stock photos (8 banners, 6 service photos, 1 Invisalign graphic) were removed. Every remaining image is the practice's own and was upscaled 4x with Real-ESRGAN before use; photos were re-matched to the copy beside them. A section-by-section audit of every page, with the fixes it produced (duplicated title suffix, long descriptions, heading order, alt text, crops), is in `docs/04-section-audit.md`.
+
 ## Design revision (2026-12-09)
 The first build was restyled to match the two inspiration builds (Ideal Dental Solutions and Valencia Dentistry): Urbanist type, warm greige/off-white surfaces, a deep harbor-slate dark tone, full-bleed photo heros and bands, photo-led cards, a draggable before/after compare slider, a Google-review rail, a floating Call / Book / Directions pill on phones and the dark "Book your visit" footer band. Every URL, all facts and all placeholders are unchanged; see `docs/02-design-plan.md` for the token table and section order.
 
 ## What changed vs. the old site
 
 **Design**
-- New identity built from their own logo: harbor navy + leaf green, one warm sand band for the offer. Fraunces headings, Manrope body, both self-hosted (no Google Fonts requests).
+- New identity built from their own logo: a deep harbor-slate dark tone, warm greige/off-white surfaces and a sage accent. One typeface, Urbanist, self-hosted via next/font (no Google Fonts requests).
 - Homepage (revised order): full-bleed photo hero → three-pillar intro → Baltimore photo band → 6 photo service cards → before/after compare slider → Dr. Barekatain → new-patient offer → Google review rail → insurance band → FAQ → three-step "Smile Reimagined" band → visit/map/form. Sticky header, floating Call / Book / Directions pill on phones.
 - One service template for all 18 services: intro, "when would I need it", 4 benefits, step-by-step process, 3 FAQs, patient review (where the live site has one), related services, CTA. Four category hubs.
 - Real content only: 4 doctor portraits, 14 real before/after cases, 12 insurer logos, 10 real patient quotes from the live site. Nothing invented; gaps are labelled placeholders.
@@ -48,6 +51,6 @@ See README "Placeholders to replace at signing". Short version: `lib/site.ts` (B
 5. **Patient forms:** real English and Spanish intake form links or PDFs.
 6. **Reviews:** Google Business Profile access (or place ID) for a live reviews embed; confirm the 4.8 / 822 figure.
 7. **Tracking:** GA4 property access (`G-82XJ64Q8YF`), any Google Ads / Meta pixel IDs, call-tracking number if used.
-8. **Media:** the two Vimeo videos (hero 1030139959, office tour 1024544062) if they own them; any additional office/team photos (current set is small and low-res).
+8. **Media:** the two Vimeo videos (hero 1030139959, office tour 1024544062) if they own them; any additional office/team photos. The site uses only the practice's own 9 photos, 4 portraits and 32 gallery images, each upscaled 4x with Real-ESRGAN from the live site's small originals (no stock photography anywhere); more originals would still help.
 9. **Domain:** DNS access at launch, plus a 301 map confirmation (URLs are already identical).
 10. **Legal:** confirm privacy/cookie policy text and the "Your Privacy Choices" consent tool they want.

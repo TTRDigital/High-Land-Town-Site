@@ -9,8 +9,8 @@ import { pageMetadata } from "@/lib/site";
 import { insurers, paymentNotes, practice } from "@/lib/data";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Financial Options & Dental Insurance",
-  description: `${practice.name} accepts ${insurers.length} PPO plans including Aetna, CareFirst, Cigna, Delta Dental, MetLife and UnitedHealthcare, plus CareCredit financing and HSA/FSA.`,
+  title: "Insurance & Financing",
+  description: `${practice.name} accepts ${insurers.length} PPO plans including Aetna, CareFirst, Cigna, Delta Dental and MetLife, plus CareCredit financing and HSA/FSA.`,
   path: "/patient-resources/financial-options/",
 });
 
@@ -19,7 +19,7 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Patient Resources", path: 
 export default function FinancialOptionsPage() {
   return (
     <>
-      <PageHero eyebrow="Patients" title="Financial options" text="Transparent fees, benefits verified before treatment, and flexible ways to pay." crumbs={crumbs} photo="garden" />
+      <PageHero eyebrow="Patients" title="Financial options" text="Transparent fees, benefits verified before treatment, and flexible ways to pay." crumbs={crumbs} />
       <section className="section on-dark bg-slate-900">
         <div className="container-x">
           <div className="mb-10 max-w-2xl">

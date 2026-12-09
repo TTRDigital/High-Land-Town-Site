@@ -13,9 +13,9 @@ export function CompareSlider({ c, priority = false }: { c: GalleryCase; priorit
   return (
     <figure>
       <div className="relative aspect-[45/25] w-full select-none overflow-hidden rounded-lg bg-grey-200">
-        <Image src={c.after} alt={`${c.label}: after treatment`} width={450} height={245} priority={priority} sizes="(min-width: 1024px) 560px, 100vw" className="absolute inset-0 h-full w-full object-cover" draggable={false} />
+        <Image src={c.after} alt={`${c.label}: after treatment`} width={1350} height={735} priority={priority} sizes="(min-width: 1024px) 560px, 100vw" className="absolute inset-0 h-full w-full object-cover" draggable={false} />
         <div className="absolute inset-0" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
-          <Image src={c.before} alt={`${c.label}: before treatment`} width={450} height={245} priority={priority} sizes="(min-width: 1024px) 560px, 100vw" className="absolute inset-0 h-full w-full object-cover" draggable={false} />
+          <Image src={c.before} alt={`${c.label}: before treatment`} width={1350} height={735} priority={priority} sizes="(min-width: 1024px) 560px, 100vw" className="absolute inset-0 h-full w-full object-cover" draggable={false} />
         </div>
         <span className="pointer-events-none absolute left-3 top-3 rounded-md bg-slate-900/85 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-white">Before</span>
         <span className="pointer-events-none absolute right-3 top-3 rounded-md bg-offwhite/90 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-ink-900">After</span>
@@ -48,7 +48,7 @@ export function CompareGallery({ cases }: { cases: GalleryCase[] }) {
           {cases.map((k, i) => (
             <li key={k.id}>
               <button type="button" onClick={() => setActive(i)} aria-pressed={i === active} aria-label={`Show ${k.label}`} className={`block w-full overflow-hidden rounded-md border-2 transition ${i === active ? "border-slate-700" : "border-transparent hover:border-grey-300"}`}>
-                <Image src={k.after} alt="" width={225} height={122} sizes="(min-width: 1024px) 160px, 30vw" className="aspect-[45/25] w-full object-cover" />
+                <Image src={k.after} alt="" width={1350} height={735} sizes="(min-width: 1024px) 160px, 30vw" className="aspect-[45/25] w-full object-cover" />
               </button>
             </li>
           ))}
@@ -66,11 +66,11 @@ export function BeforeAfterCard({ c, priority = false }: { c: GalleryCase; prior
     <figure className="overflow-hidden rounded-lg bg-offwhite">
       <div className="grid grid-cols-2 gap-0.5">
         <div className="relative">
-          <Image src={c.before} alt={`${c.label}: before treatment`} width={460} height={240} priority={priority} sizes="(min-width: 1024px) 220px, 45vw" className="aspect-[23/12] w-full object-cover" />
+          <Image src={c.before} alt={`${c.label}: before treatment`} width={1350} height={735} priority={priority} sizes="(min-width: 1024px) 220px, 45vw" className="aspect-[23/12] w-full object-cover" />
           <span className="absolute left-2 top-2 rounded-md bg-slate-900/85 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-white">Before</span>
         </div>
         <div className="relative">
-          <Image src={c.after} alt={`${c.label}: after treatment`} width={460} height={240} priority={priority} sizes="(min-width: 1024px) 220px, 45vw" className="aspect-[23/12] w-full object-cover" />
+          <Image src={c.after} alt={`${c.label}: after treatment`} width={1350} height={735} priority={priority} sizes="(min-width: 1024px) 220px, 45vw" className="aspect-[23/12] w-full object-cover" />
           <span className="absolute left-2 top-2 rounded-md bg-offwhite/90 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-ink-900">After</span>
         </div>
       </div>

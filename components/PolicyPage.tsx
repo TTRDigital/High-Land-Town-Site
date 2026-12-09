@@ -6,7 +6,7 @@ import type { PolicyBlock } from "@/lib/data/policies";
 export function PolicyPage({ title, blocks, crumbs, note }: { title: string; blocks: PolicyBlock[]; crumbs: Crumb[]; note?: string }) {
   return (
     <>
-      <PageHero eyebrow="Legal" title={title} crumbs={crumbs} photo="skyline" />
+      <PageHero eyebrow="Legal" title={title} crumbs={crumbs} />
       <section className="section bg-offwhite">
         <div className="container-x max-w-3xl">
         {note && <p className="mb-6 text-xs text-grey-600"><strong className="text-ink-900">Note:</strong> {note}</p>}

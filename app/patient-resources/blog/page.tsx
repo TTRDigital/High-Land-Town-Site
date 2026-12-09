@@ -19,7 +19,7 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Patient Resources", path: 
 export default function BlogPage() {
   return (
     <>
-      <PageHero eyebrow="Blog" title="From our dental team" text="Read our most recent posts." crumbs={crumbs} photo="skyline" />
+      <PageHero eyebrow="Blog" title="From our dental team" text="Read our most recent posts." crumbs={crumbs} />
       <section className="section bg-offwhite">
         <ul className="container-x max-w-3xl divide-y divide-grey-300/80 border-y border-grey-300/80">
           {posts.map((p) => (

@@ -18,7 +18,7 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Patient Resources", path: 
 export default function PatientFormsPage() {
   return (
     <>
-      <PageHero eyebrow="Patients" title="Patient forms" text="If you're coming in for the first time, fill out your patient forms beforehand to save time at check-in." crumbs={crumbs} photo="garden" />
+      <PageHero eyebrow="Patients" title="Patient forms" text="If you're coming in for the first time, fill out your patient forms beforehand to save time at check-in." crumbs={crumbs} />
       <section className="section bg-offwhite">
         <div className="container-x max-w-3xl">
           <p className="text-[0.95rem] text-grey-600 sm:text-base">

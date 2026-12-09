@@ -41,7 +41,7 @@ export function ContactSection({ showForm = true, tone = "warm" }: { showForm?: 
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-5">
             <p className="eyebrow mb-3">Visit us</p>
-            <h2 id="contact-title" className="text-[1.75rem] sm:text-[2.25rem]">Visit {practice.name} in Highlandtown</h2>
+            <h2 id="contact-title" className="text-[1.75rem] sm:text-[2.25rem]">Visit us on Eastern Avenue</h2>
             <ul className="mt-8 space-y-6">
               <Row Icon={MapPin}>
                 <p className="text-ink-900">{practice.address.street}</p>

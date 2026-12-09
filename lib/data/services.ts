@@ -8,7 +8,11 @@ export const categories: ServiceCategory[] = [
     tagline: "Checkups, cleanings and everyday care for every age",
     intro:
       "From routine checkups to comprehensive treatment, our family dentists care for children (8 and up), adults and seniors under one roof. Expect a thorough exam, honest guidance and a comfortable, stress-free visit.",
-    image: "/images/office/firstvisit_photo1.webp",
+    metaDescription: "Family dentist in Baltimore, MD for kids (8+), adults and seniors: checkups, cleanings, emergencies, TMJ care and extractions. Call 410-327-5488.",
+    image: "/images/office/faq_photo.webp",
+    imageAlt: "Two smiling Highlandtown Dental Group team members",
+    imageWidth: 2000,
+    imageHeight: 2269,
   },
   {
     slug: "restorative-dentistry",
@@ -17,7 +21,11 @@ export const categories: ServiceCategory[] = [
     tagline: "Repair, replace and rebuild with natural-looking results",
     intro:
       "Life takes a toll on teeth. Whether you need a crown, a bridge, implants, dentures or a root canal, restorative dentistry brings back the health, function and look of your smile.",
-    image: "/images/services/crowns.webp",
+    metaDescription: "Crowns, bridges, implants, dentures and root canals in Baltimore, MD. Restorative dentistry that brings back health, function and looks. Call 410-327-5488.",
+    image: "/images/office/firstvisit_photo1.webp",
+    imageAlt: "A Highlandtown Dental Group dentist treating a patient",
+    imageWidth: 2000,
+    imageHeight: 2575,
   },
   {
     slug: "cosmetic-dentistry",
@@ -26,7 +34,11 @@ export const categories: ServiceCategory[] = [
     tagline: "Where the artistry of dentistry meets the science of a beautiful smile",
     intro:
       "Cosmetic dentistry corrects discoloration, chips, cracks and gaps so you can share your smile without hesitation. Every plan is tailored to your goals and your face.",
-    image: "/images/services/veneers.webp",
+    metaDescription: "Veneers and teeth whitening in Baltimore, MD. Cosmetic dentistry tailored to your goals and your face at Highlandtown Dental Group. Call 410-327-5488.",
+    image: "/images/gallery/case-11-after.webp",
+    imageAlt: "A real Highlandtown Dental Group patient's smile after cosmetic treatment",
+    imageWidth: 1350,
+    imageHeight: 735,
   },
   {
     slug: "dental-technology",
@@ -35,7 +47,11 @@ export const categories: ServiceCategory[] = [
     tagline: "Precise diagnostics and more comfortable visits",
     intro:
       "We invest in digital tools that make care faster, more accurate and more comfortable: 3D digital impressions, CBCT imaging, the iTero® scanner and fully paperless charting.",
-    image: "/images/office/firstvisit_photo2.webp",
+    metaDescription: "3D digital impressions, CBCT imaging, the iTero® scanner and paperless charting in Baltimore, MD. Faster, more accurate, more comfortable visits. 410-327-5488.",
+    image: "/images/office/firstvisit_photo3.webp",
+    imageAlt: "Two Highlandtown Dental Group team members beside the digital charting screen",
+    imageWidth: 1212,
+    imageHeight: 944,
   },
 ];
 
@@ -51,7 +67,7 @@ export const services: Service[] = [
     category: "general-family-dentistry",
     name: "Emergency Dental Care",
     h1: "Emergency Dentist in Baltimore, MD",
-    metaTitle: "Emergency Dentist Baltimore, MD | Same-Day Dental Care | Highlandtown Dental Group",
+    metaTitle: "Emergency Dentist Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
       "Toothache, broken or knocked-out tooth? Call Highlandtown Dental Group at 410-327-5488 for prompt emergency dental care in Baltimore, MD.",
     tagline: "Fast, compassionate relief when you need it most",
@@ -76,7 +92,6 @@ export const services: Service[] = [
       { q: "What should I do with a knocked-out tooth?", a: "Hold it by the crown, not the root, rinse gently without scrubbing, and keep it moist in milk or inside your cheek. Call us immediately; the sooner we see you, the better the chance of saving it." },
       { q: "Do you accept insurance for emergency visits?", a: "Yes. We work with most major PPO plans, and we'll explain costs before any treatment. CareCredit financing is also available." },
     ],
-    image: "/images/services/emergencydentist.webp",
     featured: true,
     related: ["root-canal-therapy", "tooth-extractions", "dental-crowns"],
   },
@@ -85,7 +100,7 @@ export const services: Service[] = [
     category: "general-family-dentistry",
     name: "Pediatric Dentistry",
     h1: "Pediatric Dentistry in Baltimore, MD",
-    metaTitle: "Pediatric Dentist Baltimore, MD | Kids 8+ | Highlandtown Dental Group",
+    metaTitle: "Pediatric Dentist Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
       "Gentle, child-friendly dental care for kids ages 8 and up in Baltimore, MD. Highlandtown Dental Group makes every visit positive. Call 410-327-5488.",
     tagline: "A positive start for growing smiles",
@@ -116,7 +131,7 @@ export const services: Service[] = [
     category: "general-family-dentistry",
     name: "Preventive Dentistry",
     h1: "Preventive Dentistry in Baltimore, MD",
-    metaTitle: "Dental Cleanings & Exams Baltimore, MD | Highlandtown Dental Group",
+    metaTitle: "Preventive Dentistry Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
       "Routine cleanings, exams and digital X-rays that catch problems early. Preventive dentistry in Baltimore, MD from Highlandtown Dental Group. Call 410-327-5488.",
     tagline: "Small habits now, fewer problems later",
@@ -147,7 +162,7 @@ export const services: Service[] = [
     category: "general-family-dentistry",
     name: "TMJ Treatment",
     h1: "TMJ Treatment in Baltimore, MD",
-    metaTitle: "TMJ Treatment Baltimore, MD | Jaw Pain Relief | Highlandtown Dental Group",
+    metaTitle: "TMJ Treatment Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
       "Jaw pain, clicking or headaches? Highlandtown Dental Group offers personalized TMJ treatment in Baltimore, MD. Call 410-327-5488 to schedule an evaluation.",
     tagline: "Relief for jaw pain, clicking and tension headaches",
@@ -178,7 +193,7 @@ export const services: Service[] = [
     category: "general-family-dentistry",
     name: "Tooth Extractions",
     h1: "Tooth Extractions in Baltimore, MD",
-    metaTitle: "Tooth Extractions Baltimore, MD | Gentle Removal | Highlandtown Dental Group",
+    metaTitle: "Tooth Extractions Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
       "Gentle tooth extractions in Baltimore, MD for decayed, damaged or impacted teeth, with clear aftercare. Highlandtown Dental Group, 410-327-5488.",
     tagline: "Gentle removal, clear aftercare, and a plan for what comes next",
@@ -211,7 +226,7 @@ export const services: Service[] = [
     category: "restorative-dentistry",
     name: "Dental Implants",
     h1: "Dental Implants in Baltimore, MD",
-    metaTitle: "Dental Implants Baltimore, MD | Permanent Tooth Replacement | Highlandtown Dental Group",
+    metaTitle: "Dental Implants Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
       "Replace missing teeth with durable, natural-looking dental implants in Baltimore, MD. Personalized care from Highlandtown Dental Group. Call 410-327-5488.",
     tagline: "A permanent, natural-looking answer to missing teeth",
@@ -236,7 +251,6 @@ export const services: Service[] = [
       { q: "Is the procedure painful?", a: "Placement is done under local anesthetic, and most patients report less discomfort than expected. We guide you through recovery." },
       { q: "Can I finance implants?", a: "Yes. We offer CareCredit financing and accept HSA/FSA payments. We'll give you a clear estimate before treatment." },
     ],
-    image: "/images/services/implants.webp",
     featured: true,
     related: ["dental-crowns", "dental-bridges", "dentures", "cbct-imaging"],
   },
@@ -245,9 +259,9 @@ export const services: Service[] = [
     category: "restorative-dentistry",
     name: "Dental Crowns",
     h1: "Dental Crowns in Baltimore, MD",
-    metaTitle: "Dental Crowns Baltimore, MD | Custom, Durable Crowns | Highlandtown Dental Group",
+    metaTitle: "Dental Crowns Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
-      "Protect and restore a damaged tooth with a custom dental crown in Baltimore, MD. Natural-looking, long-lasting results from Highlandtown Dental Group. Call 410-327-5488.",
+      "Protect and restore a damaged tooth with a custom dental crown in Baltimore, MD. Natural-looking, long-lasting results. Highlandtown Dental Group, 410-327-5488.",
     tagline: "Protect a weak tooth and restore its shape, strength and look",
     intro:
       "A dental crown is a custom-fitted cap that covers a damaged or decayed tooth. Crafted from porcelain, ceramic or metal alloys to closely mimic natural teeth, each crown is matched to your unique dental structure for comfort and durability.",
@@ -270,7 +284,6 @@ export const services: Service[] = [
       { q: "Porcelain or metal?", a: "Porcelain offers the most natural look; metal alloys are very strong for back teeth. We'll recommend the best option for the tooth." },
       { q: "Will the crown look fake?", a: "No. Crowns are custom shaded and shaped to match your neighboring teeth." },
     ],
-    image: "/images/services/crowns.webp",
     featured: true,
     related: ["porcelain-dental-crowns", "root-canal-therapy", "dental-implants"],
   },
@@ -279,7 +292,7 @@ export const services: Service[] = [
     category: "restorative-dentistry",
     name: "Porcelain Dental Crowns",
     h1: "Porcelain Dental Crowns in Baltimore, MD",
-    metaTitle: "Porcelain Crowns Baltimore, MD | Lifelike Restorations | Highlandtown Dental Group",
+    metaTitle: "Porcelain Crowns Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
       "Porcelain dental crowns in Baltimore, MD that mimic natural enamel. Durable, biocompatible, custom-made at Highlandtown Dental Group. Call 410-327-5488.",
     tagline: "Lifelike strength for damaged or weakened teeth",
@@ -311,9 +324,9 @@ export const services: Service[] = [
     category: "restorative-dentistry",
     name: "Dental Bridges",
     h1: "Dental Bridges in Baltimore, MD",
-    metaTitle: "Dental Bridges Baltimore, MD | Replace Missing Teeth | Highlandtown Dental Group",
+    metaTitle: "Dental Bridges Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
-      "Bridge the gap from missing teeth with a custom dental bridge in Baltimore, MD. Restore chewing, speech and your smile at Highlandtown Dental Group. Call 410-327-5488.",
+      "Replace missing teeth with a custom dental bridge in Baltimore, MD. Restore chewing, speech and your smile at Highlandtown Dental Group. Call 410-327-5488.",
     tagline: "Close the gap and keep neighboring teeth where they belong",
     intro:
       "A dental bridge is a reliable way to replace one or more missing teeth. Anchored by crowns on the neighboring teeth, a custom bridge restores chewing, speech and the look of your smile while keeping surrounding teeth from shifting.",
@@ -343,7 +356,7 @@ export const services: Service[] = [
     category: "restorative-dentistry",
     name: "Dentures",
     h1: "Custom-Made Dentures in Baltimore, MD",
-    metaTitle: "Dentures Baltimore, MD | Full & Partial Dentures | Highlandtown Dental Group",
+    metaTitle: "Dentures Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
       "Custom full and partial dentures in Baltimore, MD that look natural and fit comfortably. Regain your smile with Highlandtown Dental Group. Call 410-327-5488.",
     tagline: "Eat, speak and smile with confidence again",
@@ -375,7 +388,7 @@ export const services: Service[] = [
     category: "restorative-dentistry",
     name: "Root Canal Therapy",
     h1: "Root Canal Therapy in Baltimore, MD",
-    metaTitle: "Root Canal Baltimore, MD | Endodontist On Staff | Highlandtown Dental Group",
+    metaTitle: "Root Canal Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
       "Save an infected tooth and stop the pain with gentle root canal therapy in Baltimore, MD. Endodontic care at Highlandtown Dental Group. Call 410-327-5488.",
     tagline: "Save your natural tooth and stop the pain",
@@ -409,9 +422,9 @@ export const services: Service[] = [
     category: "cosmetic-dentistry",
     name: "Dental Veneers",
     h1: "Dental Veneers in Baltimore, MD",
-    metaTitle: "Dental Veneers Baltimore, MD | Porcelain Veneers | Highlandtown Dental Group",
+    metaTitle: "Dental Veneers Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
-      "Transform chips, gaps and discoloration with custom porcelain veneers in Baltimore, MD. Natural, durable results at Highlandtown Dental Group. Call 410-327-5488.",
+      "Fix chips, gaps and discoloration with custom porcelain veneers in Baltimore, MD. Natural, durable results at Highlandtown Dental Group. Call 410-327-5488.",
     tagline: "A dramatic smile transformation in just a few visits",
     intro:
       "Veneers are thin, custom-made shells bonded to the front of your teeth to change their color, shape, size or length. Our dentists use advanced techniques to ensure a natural look and feel.",
@@ -433,7 +446,6 @@ export const services: Service[] = [
       { q: "Are veneers reversible?", a: "A small amount of enamel is usually removed, so veneers are considered a long-term commitment." },
       { q: "Do veneers look natural?", a: "Yes. They're custom shaded and shaped to blend with your smile." },
     ],
-    image: "/images/services/veneers.webp",
     featured: true,
     related: ["teeth-whitening", "porcelain-dental-crowns", "invisalign"],
   },
@@ -442,7 +454,7 @@ export const services: Service[] = [
     category: "cosmetic-dentistry",
     name: "Teeth Whitening",
     h1: "Teeth Whitening in Baltimore, MD",
-    metaTitle: "Teeth Whitening Baltimore, MD | Professional Whitening | Highlandtown Dental Group",
+    metaTitle: "Teeth Whitening Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
       "Safe, fast, professional teeth whitening in Baltimore, MD with results over-the-counter kits can't match. Highlandtown Dental Group, 410-327-5488.",
     tagline: "Lift stains safely for a brighter, more confident smile",
@@ -466,7 +478,6 @@ export const services: Service[] = [
       { q: "How long do results last?", a: "Months to years depending on diet and habits. Touch-ups keep your smile bright." },
       { q: "Does whitening work on crowns or veneers?", a: "No. Whitening affects natural enamel only, so we plan it before cosmetic restorations." },
     ],
-    image: "/images/services/teethwhitening.webp",
     featured: true,
     related: ["dental-veneers", "preventive-dentistry"],
   },
@@ -477,9 +488,9 @@ export const services: Service[] = [
     category: null,
     name: "Invisalign®",
     h1: "Invisalign® Clear Aligners in Baltimore, MD",
-    metaTitle: "Invisalign Baltimore, MD | Clear Aligners | Highlandtown Dental Group",
+    metaTitle: "Invisalign Baltimore, MD | Highlandtown Dental Group",
     metaDescription:
-      "Straighten your teeth discreetly with Invisalign® clear aligners in Baltimore, MD. Digital scan, custom plan, no brackets. Highlandtown Dental Group, 410-327-5488.",
+      "Straighten teeth discreetly with Invisalign® clear aligners in Baltimore, MD. Digital scan, custom plan, no brackets. Highlandtown Dental Group, 410-327-5488.",
     tagline: "Straighten discreetly with clear aligners designed around your life",
     intro:
       "Invisalign® uses a series of clear, custom-made aligners to gradually move your teeth into their ideal position. They're virtually invisible and removable for eating and cleaning, with no metal brackets or wires.",
@@ -502,7 +513,6 @@ export const services: Service[] = [
       { q: "How many hours a day do I wear them?", a: "About 20 to 22 hours a day, removing them only to eat and clean your teeth." },
       { q: "Is Invisalign covered by insurance?", a: "Some plans include orthodontic benefits. We verify coverage and offer flexible payment options." },
     ],
-    image: "/images/services/invisalign.webp",
     featured: true,
     related: ["itero-digital-scanner", "teeth-whitening", "dental-veneers"],
   },
@@ -513,7 +523,7 @@ export const services: Service[] = [
     category: "dental-technology",
     name: "3D Digital Impressions",
     h1: "3D Digital Impressions in Baltimore, MD",
-    metaTitle: "3D Digital Impressions | No Goopy Molds | Highlandtown Dental Group, Baltimore",
+    metaTitle: "3D Digital Impressions | Highlandtown Dental Group",
     metaDescription:
       "Fast, precise 3D digital impressions replace uncomfortable molds for crowns, bridges, veneers and aligners at Highlandtown Dental Group in Baltimore, MD.",
     tagline: "No more goopy molds",
@@ -544,7 +554,7 @@ export const services: Service[] = [
     category: "dental-technology",
     name: "CBCT Imaging",
     h1: "CBCT 3D Imaging in Baltimore, MD",
-    metaTitle: "CBCT Cone Beam Imaging | 3D Dental X-Rays | Highlandtown Dental Group, Baltimore",
+    metaTitle: "CBCT Cone Beam Imaging | Highlandtown Dental Group",
     metaDescription:
       "Cone beam CT imaging gives detailed 3D views for implant planning, TMJ evaluation and complex cases at Highlandtown Dental Group in Baltimore, MD.",
     tagline: "A complete 3D view for precise planning",
@@ -575,7 +585,7 @@ export const services: Service[] = [
     category: "dental-technology",
     name: "iTero® Digital Scanner",
     h1: "iTero® Digital Scanner in Baltimore, MD",
-    metaTitle: "iTero Digital Scanner | Invisalign Scans | Highlandtown Dental Group, Baltimore",
+    metaTitle: "iTero Digital Scanner | Highlandtown Dental Group",
     metaDescription:
       "The iTero® digital scanner creates a precise 3D model of your teeth for Invisalign, crowns and smile makeovers at Highlandtown Dental Group in Baltimore, MD.",
     tagline: "See your smile plan before you start",
@@ -606,7 +616,7 @@ export const services: Service[] = [
     category: "dental-technology",
     name: "Paperless Charting",
     h1: "Paperless Charting",
-    metaTitle: "Paperless Charting | Digital Patient Records | Highlandtown Dental Group, Baltimore",
+    metaTitle: "Paperless Charting | Highlandtown Dental Group",
     metaDescription:
       "Secure digital records make visits faster and more accurate at Highlandtown Dental Group in Baltimore, MD. Complete forms online before your visit.",
     tagline: "Secure digital records, smoother visits",

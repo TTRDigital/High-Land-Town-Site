@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: PageProps<"/[post]">): Promis
   const { post } = await params;
   const p = posts.find((x) => x.slug === post);
   if (!p) return {};
-  return pageMetadata({ title: p.title, description: p.excerpt, path: `/${p.slug}/` });
+  return pageMetadata({ title: p.metaTitle, description: p.excerpt, path: `/${p.slug}/` });
 }
 
 function renderInline(text: string) {
@@ -42,7 +42,7 @@ export default async function PostPage({ params }: PageProps<"/[post]">) {
   };
   return (
     <>
-      <PageHero eyebrow={`Posted ${new Date(p.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}`} title={p.title} crumbs={crumbs} photo="skyline" />
+      <PageHero eyebrow={`Posted ${new Date(p.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}`} title={p.title} crumbs={crumbs} />
       <section className="section bg-offwhite">
         <article className="prose-site container-x max-w-3xl">
           {p.body.map((para, i) => <p key={i}>{renderInline(para)}</p>)}

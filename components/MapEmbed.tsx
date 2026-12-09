@@ -23,7 +23,7 @@ export function MapEmbed({ className = "" }: { className?: string }) {
   }
   return (
     <button type="button" onClick={() => setLoaded(true)} className={`group relative block text-left ${box}`}>
-      <Image src="/images/misc/map.webp" alt="" width={548} height={527} sizes="(min-width: 1024px) 640px, 100vw" className="absolute inset-0 h-full w-full object-cover saturate-[0.6]" />
+      <Image src="/images/misc/map.webp" alt="" width={1096} height={1054} sizes="(min-width: 1024px) 640px, 100vw" className="absolute inset-0 h-full w-full object-cover saturate-[0.6]" />
       <span className="absolute inset-0 flex items-center justify-center bg-slate-900/15 transition group-hover:bg-slate-900/25">
         <span className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-[0.95rem] font-medium text-ink-900 shadow-lift">
           <MapPin className="h-4 w-4" aria-hidden="true" /> Load map<span className="sr-only"> (interactive Google Map)</span>

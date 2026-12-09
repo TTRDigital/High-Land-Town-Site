@@ -25,7 +25,7 @@ const titleSuffix = ` | ${practice.name}`;
 export function pageMetadata(opts: { title: string; description: string; path: string; image?: string }): Metadata {
   const title = opts.title.includes(practice.name) ? opts.title : `${opts.title}${titleSuffix}`;
   return {
-    title,
+    title: { absolute: title },
     description: opts.description,
     alternates: { canonical: opts.path },
     openGraph: {
@@ -35,7 +35,7 @@ export function pageMetadata(opts: { title: string; description: string; path: s
       siteName: practice.name,
       type: "website",
       locale: "en_US",
-      images: [{ url: opts.image ?? "/images/office/storefront.webp" }],
+      images: [{ url: opts.image ?? "/images/office/storefront-1600.webp" }],
     },
     // Staging: never let this site compete with the live site.
     robots: isStaging ? { index: false, follow: false, noarchive: true, googleBot: { index: false, follow: false } } : { index: true, follow: true },

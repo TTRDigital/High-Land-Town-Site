@@ -40,7 +40,11 @@ export type ServiceCategory = {
   shortName: string;
   tagline: string;
   intro: string;
+  metaDescription: string;
   image?: string;
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
 };
 
 export type Service = {
@@ -70,4 +74,4 @@ export type Insurer = { name: string; logo?: string };
 
 export type Offer = { title: string; detail: string; terms: string; placeholder: boolean; sourceImage: string };
 
-export type Post = { slug: string; title: string; date: string; excerpt: string; body: string[] };
+export type Post = { slug: string; title: string; metaTitle: string; date: string; excerpt: string; body: string[] };

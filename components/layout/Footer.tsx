@@ -26,7 +26,7 @@ export function Footer() {
         </div>
 
         <div className="grid gap-10 py-12 lg:grid-cols-12 lg:py-16">
-          <div className="lg:col-span-4">
+          <div className="lg:col-span-3">
             <Image src="/images/brand/logo-footer.webp" alt={`${practice.name} logo`} width={428} height={144} className="h-12 w-auto" />
             <p className="mt-5 max-w-xs text-[0.95rem] text-white/75">
               Comfortable, personalized dentistry for all ages, on Eastern Avenue in Baltimore&apos;s Highlandtown neighborhood.
@@ -78,12 +78,12 @@ export function Footer() {
             </ul>
           </nav>
 
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-3">
             <h2 className={head}>Hours &amp; location</h2>
             <ul className="space-y-3 text-[0.95rem] text-white/80">
               <li className="flex gap-2.5"><MapPin className="mt-1 h-4 w-4 shrink-0 text-sage-300" aria-hidden="true" /><a href={links.directions} target="_blank" rel="noopener noreferrer" className="hover:text-white">{practice.address.street}<br />{practice.address.city}, {practice.address.regionShort} {practice.address.postalCode}</a></li>
               <li className="flex gap-2.5"><Phone className="mt-1 h-4 w-4 shrink-0 text-sage-300" aria-hidden="true" /><a href={practice.phoneHref} className="hover:text-white">{practice.phone}</a></li>
-              <li className="flex gap-2.5"><Clock className="mt-1 h-4 w-4 shrink-0 text-sage-300" aria-hidden="true" /><span>Mon – Thu: 9am – 6pm<br />Fri: 9am – 5pm<br />Sat – Sun: Closed</span></li>
+              <li className="flex gap-2.5"><Clock className="mt-1 h-4 w-4 shrink-0 text-sage-300" aria-hidden="true" /><span className="whitespace-nowrap">Mon – Thu: 9am – 6pm<br />Fri: 9am – 5pm<br />Sat – Sun: Closed</span></li>
             </ul>
           </div>
         </div>

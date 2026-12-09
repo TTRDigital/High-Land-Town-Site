@@ -20,7 +20,7 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Contact Us", path: "/conta
 export default function ContactPage() {
   return (
     <>
-      <PageHero eyebrow="Contact" title="Contact your dentist in Baltimore, Maryland" text="Call, request an appointment online or stop by our Eastern Avenue office." crumbs={crumbs} photo="rowhouses" />
+      <PageHero eyebrow="Contact" title="Contact your dentist in Baltimore, Maryland" text="Call, request an appointment online or stop by our Eastern Avenue office." crumbs={crumbs} />
       <section className="section bg-offwhite">
         <div className="container-x grid gap-10 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-5">
@@ -48,7 +48,7 @@ export default function ContactPage() {
           </div>
           <div className="space-y-6 lg:col-span-7">
             <MapEmbed />
-            <GhlFormPlaceholder />
+            <GhlFormPlaceholder headingLevel={2} />
           </div>
         </div>
       </section>

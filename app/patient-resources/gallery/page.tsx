@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/site";
 import { galleryCases, practice } from "@/lib/data";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Smile Gallery | Before & After",
+  title: "Before & After Smile Gallery",
   description: `${galleryCases.length} real before-and-after smiles from ${practice.name} in Baltimore, MD. Call 410-327-5488 to start your own transformation.`,
   path: "/patient-resources/gallery/",
 });
@@ -18,7 +18,7 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Patient Resources", path: 
 export default function GalleryPage() {
   return (
     <>
-      <PageHero eyebrow="Smile gallery" title="Before & after" text="Take a look at the smiles our dentists and team have worked hard to improve. Every case is a real Highlandtown Dental Group patient." crumbs={crumbs} photo="smiles" />
+      <PageHero eyebrow="Smile gallery" title="Before & after" text="Take a look at the smiles our dentists and team have worked hard to improve. Every case is a real Highlandtown Dental Group patient." crumbs={crumbs} />
       <section className="section bg-warm">
         <div className="container-x"><CompareGallery cases={galleryCases.slice(0, 6)} /></div>
       </section>

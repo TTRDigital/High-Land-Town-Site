@@ -27,7 +27,7 @@ export default function ServicesPage() {
           {categories.map((c) => (
             <div key={c.slug} className="grid gap-8 lg:grid-cols-12 lg:gap-14">
               <div className="lg:col-span-4">
-                {c.image && <Image src={c.image} alt="" width={540} height={360} sizes="(min-width: 1024px) 380px, 100vw" className="mb-5 aspect-[4/3] w-full rounded-lg object-cover" />}
+                {c.image && <Image src={c.image} alt={c.imageAlt ?? ""} width={c.imageWidth ?? 1200} height={c.imageHeight ?? 900} sizes="(min-width: 1024px) 380px, 100vw" className="mb-5 aspect-[4/3] w-full rounded-lg object-cover" />}
                 <p className="eyebrow mb-2">{c.shortName}</p>
                 <h2 className="text-2xl sm:text-3xl"><Link href={categoryPath(c)} className="hover:text-slate-700">{c.name}</Link></h2>
                 <p className="mt-3 text-[0.95rem] text-grey-600">{c.tagline}</p>
@@ -51,7 +51,6 @@ export default function ServicesPage() {
           {standalone.map((s) => (
             <div key={s.slug} className="grid gap-8 lg:grid-cols-12 lg:gap-14">
               <div className="lg:col-span-4">
-                {s.image && <Image src={s.image} alt="" width={540} height={300} sizes="(min-width: 1024px) 380px, 100vw" className="mb-5 aspect-[4/3] w-full rounded-lg object-cover" />}
                 <p className="eyebrow mb-2">Clear aligners</p>
                 <h2 className="text-2xl sm:text-3xl"><Link href={servicePath(s)} className="hover:text-slate-700">{s.name}</Link></h2>
                 <p className="mt-3 text-[0.95rem] text-grey-600">{s.tagline}</p>

@@ -5,6 +5,7 @@ export const posts: Post[] = [
   {
     slug: "advantages-of-invisalign-over-traditional-braces",
     title: "Advantages of Invisalign® over traditional braces",
+    metaTitle: "Invisalign vs. Braces: 5 Advantages",
     date: "2024-02-19",
     excerpt:
       "Misaligned teeth not only cause esthetic problems but can also create functional issues. Here are the advantages clear aligners provide over metal braces.",
@@ -22,9 +23,10 @@ export const posts: Post[] = [
   {
     slug: "catch-cancer-at-early-stage-with-regular-dental-visit",
     title: "Catch cancer at an early stage with regular dental visits",
+    metaTitle: "Oral Cancer Screening at Dental Visits",
     date: "2024-02-19",
     excerpt:
-      "Oral cancer usually causes no pain or symptoms at the early stages. Your dental hygienist or dentist can detect the signs early, which is why a visit every six months matters.",
+      "Oral cancer usually causes no pain or symptoms early on. Your hygienist or dentist can spot the signs first, which is why a visit every six months matters.",
     body: [
       "Oral cancer is becoming more prevalent and usually there is no pain or symptoms at the early stages. If you are a smoker, your chance of getting oral cancer is very high. The response rate of many lesions is good and much progress has been made in this area, but the cure rate is not high. Higher grade lymphomas are associated with a 60% mortality rate at 5 years after diagnosis and treatment.",
       "So it is very important to catch these types of cancer at their earliest stage. Your dental hygienist or dentist can detect these signs at their earliest stage. That is why it is very important to have a regular dental visit every 6 months, especially if you are a smoker.",

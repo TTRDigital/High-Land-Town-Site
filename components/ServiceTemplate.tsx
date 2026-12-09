@@ -20,16 +20,21 @@ export function serviceCrumbs(s: Service): Crumb[] {
   return crumbs;
 }
 
+/** Lower-cases a service name for mid-sentence use but keeps acronyms (TMJ, CBCT, 3D) and brand names (iTero®, Invisalign®). */
+const casual = (name: string) => name.split(" ").map((w) => (/^[A-Z0-9]{2,}$/.test(w) || /®/.test(w) || /^[a-z]+[A-Z]/.test(w) ? w : w.toLowerCase())).join(" ");
+
 export function ServiceTemplate({ service: s }: { service: Service }) {
   const crumbs = serviceCrumbs(s);
   const related = (s.related ?? []).map(getService).filter(Boolean) as Service[];
   const review = reviews.find((r) => r.service === s.slug);
+  const cat = s.category ? getCategory(s.category) : null;
+  const aside = cat?.image ? { src: cat.image, alt: cat.imageAlt ?? "", w: cat.imageWidth ?? 1200, h: cat.imageHeight ?? 900 } : null;
   return (
     <>
-      <PageHero eyebrow={s.name} title={s.h1} text={s.tagline} crumbs={crumbs} photo="smiles">
+      <PageHero eyebrow={s.name} title={s.h1} text={s.tagline} crumbs={crumbs}>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <Link href={links.book} className="inline-flex items-center justify-center rounded-full border border-white/70 px-6 py-3 text-[0.95rem] font-medium text-white hover:bg-white/10">Schedule Appointment</Link>
-          <a href={practice.phoneHref} className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-[0.95rem] font-medium text-ink-900 hover:bg-offwhite">Call {practice.phone}</a>
+          <Link href={links.book} className="inline-flex items-center justify-center rounded-full bg-slate-800 px-6 py-3 text-[0.95rem] font-medium text-white hover:bg-slate-900">Schedule Appointment</Link>
+          <a href={practice.phoneHref} className="inline-flex items-center justify-center rounded-full border border-ink-900/50 px-6 py-3 text-[0.95rem] font-medium text-ink-900 hover:bg-white/60">Call {practice.phone}</a>
         </div>
       </PageHero>
 
@@ -42,8 +47,8 @@ export function ServiceTemplate({ service: s }: { service: Service }) {
             <p className="mt-4 text-[0.95rem] text-grey-600 sm:text-base">{s.whenNeeded}</p>
           </div>
           <aside className="lg:col-span-5">
-            {s.image && <Image src={s.image} alt="" width={540} height={300} sizes="(min-width: 1024px) 460px, 100vw" className="aspect-[16/10] w-full rounded-lg object-cover" />}
-            <div className="mt-6 rounded-lg bg-warm p-6">
+            {aside && <Image src={aside.src} alt={aside.alt} width={aside.w} height={aside.h} sizes="(min-width: 1024px) 460px, 100vw" className="aspect-[16/10] w-full rounded-lg object-cover object-[50%_20%]" />}
+            <div className={`rounded-lg bg-warm p-6 ${aside ? "mt-6" : ""}`}>
               <p className="eyebrow mb-4">Why patients choose us</p>
               <ul className="space-y-4">
                 {s.benefits.map((b) => (
@@ -110,7 +115,7 @@ export function ServiceTemplate({ service: s }: { service: Service }) {
         </div>
       </section>
 
-      <FinalCta title={`Ready to talk about ${s.name.toLowerCase()}?`} text={`Schedule a consultation at our Baltimore office or call ${practice.phone}. We'll explain your options and costs before any treatment.`} />
+      <FinalCta title={`Ready to talk about ${casual(s.name)}?`} text={`Schedule a consultation at our Baltimore office or call ${practice.phone}. We'll explain your options and costs before any treatment.`} />
       <JsonLd data={[breadcrumbSchema(crumbs), faqSchema(s.faqs), serviceSchema({ name: s.name, description: s.metaDescription, path: servicePath(s) })]} />
     </>
   );

@@ -27,7 +27,7 @@ const items = [
 export default function PatientResourcesPage() {
   return (
     <>
-      <PageHero eyebrow="Patients" title="Patient resources" text="We want to make things as easy as possible for our patients. Here's everything you need before, during and after your visit." crumbs={crumbs} photo="garden" />
+      <PageHero eyebrow="Patients" title="Patient resources" text="We want to make things as easy as possible for our patients. Here's everything you need before, during and after your visit." crumbs={crumbs} />
       <section className="section bg-offwhite">
         <ul className="container-x grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {items.map(({ href, n, title, text }) => (

@@ -11,7 +11,7 @@ import { pageMetadata, links } from "@/lib/site";
 import { reviews, practice } from "@/lib/data";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Patient Reviews | Dentists in Baltimore, MD",
+  title: "Patient Reviews | Baltimore, MD",
   description: `Read what patients say about ${practice.name}: ${practice.rating.value} stars from ${practice.rating.count}+ reviews. Looking for a new dentist in Baltimore? Call 410-327-5488.`,
   path: "/patient-resources/reviews/",
 });
@@ -21,8 +21,8 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Patient Resources", path: 
 export default function ReviewsPage() {
   return (
     <>
-      <PageHero eyebrow="Reviews" title="Looking for new dentists in Baltimore, Maryland?" text="Our dentists and team always strive to give you the personalized treatment you deserve in an environment where you feel safe." crumbs={crumbs} photo="smiles">
-        <div className="mt-8 inline-flex items-center gap-3 rounded-lg bg-white px-4 py-3 text-ink-900">
+      <PageHero eyebrow="Reviews" title="Looking for new dentists in Baltimore, Maryland?" text="Our dentists and team always strive to give you the personalized treatment you deserve in an environment where you feel safe." crumbs={crumbs}>
+        <div className="mt-8 inline-flex items-center gap-3 rounded-lg bg-white px-4 py-3 text-ink-900 shadow-card">
           <GoogleG className="h-7 w-7" />
           <div>
             <p className="flex items-center gap-2 text-lg leading-none">{practice.rating.value} <Stars count={5} label={`${practice.rating.value} out of 5 stars`} /></p>

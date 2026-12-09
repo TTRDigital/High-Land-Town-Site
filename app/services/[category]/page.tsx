@@ -24,7 +24,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/services/[category]">): Promise<Metadata> {
   const { category } = await params;
   const c = getCategory(category);
-  if (c) return pageMetadata({ title: `${c.name} in Baltimore, MD`, description: c.intro, path: categoryPath(c), image: c.image });
+  if (c) return pageMetadata({ title: `${c.name} Baltimore, MD`, description: c.metaDescription, path: categoryPath(c), image: c.image });
   const s = getService(category);
   if (s && s.category === null) return pageMetadata({ title: s.metaTitle, description: s.metaDescription, path: servicePath(s), image: s.image });
   return {};
@@ -41,10 +41,10 @@ export default async function CategoryPage({ params }: PageProps<"/services/[cat
   const crumbs = [{ name: "Home", path: "/" }, { name: "Services", path: "/services/" }, { name: c.name, path: categoryPath(c) }];
   return (
     <>
-      <PageHero eyebrow={c.shortName} title={`${c.name} in Baltimore, MD`} text={c.tagline} crumbs={crumbs} photo="smiles">
+      <PageHero eyebrow={c.shortName} title={`${c.name} in Baltimore, MD`} text={c.tagline} crumbs={crumbs}>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <Link href={links.book} className="inline-flex items-center justify-center rounded-full border border-white/70 px-6 py-3 text-[0.95rem] font-medium text-white hover:bg-white/10">Schedule Appointment</Link>
-          <a href={practice.phoneHref} className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-[0.95rem] font-medium text-ink-900 hover:bg-offwhite">Call {practice.phone}</a>
+          <Link href={links.book} className="inline-flex items-center justify-center rounded-full bg-slate-800 px-6 py-3 text-[0.95rem] font-medium text-white hover:bg-slate-900">Schedule Appointment</Link>
+          <a href={practice.phoneHref} className="inline-flex items-center justify-center rounded-full border border-ink-900/50 px-6 py-3 text-[0.95rem] font-medium text-ink-900 hover:bg-white/60">Call {practice.phone}</a>
         </div>
       </PageHero>
       <section className="section bg-offwhite">
@@ -56,7 +56,7 @@ export default async function CategoryPage({ params }: PageProps<"/services/[cat
             </p>
           </div>
           <div className="lg:col-span-5">
-            {c.image && <Image src={c.image} alt="" width={540} height={360} sizes="(min-width: 1024px) 460px, 100vw" className="aspect-[4/3] w-full rounded-lg object-cover" />}
+            {c.image && <Image src={c.image} alt={c.imageAlt ?? ""} width={c.imageWidth ?? 1200} height={c.imageHeight ?? 900} sizes="(min-width: 1024px) 460px, 100vw" className="aspect-[4/3] w-full rounded-lg object-cover" />}
           </div>
         </div>
       </section>
