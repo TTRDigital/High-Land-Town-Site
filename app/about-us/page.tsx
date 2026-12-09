@@ -91,7 +91,7 @@ export default function AboutPage() {
             <div className="mt-7"><Button href="/patient-resources/patient-forms/" variant="outline">New patient forms</Button></div>
           </div>
           <div className="grid grid-cols-2 gap-3 lg:col-span-7">
-            <Image src="/images/office/firstvisit_photo1.webp" alt="A Highlandtown Dental Group dentist treating a patient" width={2000} height={2575} sizes="(min-width: 1024px) 340px, 50vw" className="row-span-2 h-full w-full rounded-lg object-cover" />
+            <Image src="/images/office/firstvisit_photo1-1000.webp" alt="A Highlandtown Dental Group dentist treating a patient" width={1000} height={1288} sizes="(min-width: 1024px) 340px, 50vw" className="row-span-2 h-full w-full rounded-lg object-cover" />
             <Image src="/images/office/firstvisit_photo2.webp" alt="A team member preparing instruments in a treatment room" width={1212} height={1604} sizes="(min-width: 1024px) 320px, 50vw" className="h-full w-full rounded-lg object-cover" />
             <Image src="/images/office/firstvisit_photo3.webp" alt="Two team members beside the digital charting screen" width={1212} height={944} sizes="(min-width: 1024px) 320px, 50vw" className="h-full w-full rounded-lg object-cover" />
           </div>

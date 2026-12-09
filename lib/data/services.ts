@@ -22,10 +22,10 @@ export const categories: ServiceCategory[] = [
     intro:
       "Life takes a toll on teeth. Whether you need a crown, a bridge, implants, dentures or a root canal, restorative dentistry brings back the health, function and look of your smile.",
     metaDescription: "Crowns, bridges, implants, dentures and root canals in Baltimore, MD. Restorative dentistry that brings back health, function and looks. Call 410-327-5488.",
-    image: "/images/office/firstvisit_photo1.webp",
+    image: "/images/office/firstvisit_photo1-1000.webp",
     imageAlt: "A Highlandtown Dental Group dentist treating a patient",
-    imageWidth: 2000,
-    imageHeight: 2575,
+    imageWidth: 1000,
+    imageHeight: 1288,
   },
   {
     slug: "cosmetic-dentistry",

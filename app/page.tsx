@@ -30,6 +30,7 @@ export default function HomePage() {
       <Pillars />
       <PhotoBand
         image="/images/office/firstvisit_photo1.webp"
+        imageMobile="/images/office/firstvisit_photo1-1000.webp"
         width={2000}
         height={2575}
         alt="A Highlandtown Dental Group dentist treating a patient"

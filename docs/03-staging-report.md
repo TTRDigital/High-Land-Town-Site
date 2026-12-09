@@ -20,14 +20,14 @@ The first build was restyled to match the two inspiration builds (Ideal Dental S
 
 | | Live site (before) | Staging (after) | Launch state* |
 |---|---|---|---|
-| Performance | 82 | 93 (home) / 96 (service page) | 92 |
+| Performance | 82 | 93 (home, after HD imagery) / 96 (service page) | 92 |
 | Accessibility | 90 | 100 | 100 |
 | Best practices | 75 | 100 | 100 |
 | SEO | 92 | 66 (noindex, by design) | 100 |
 | LCP | 2.3 s | 3.1 s simulated (0.2 s observed) | |
 | Total blocking time | 610 ms | 120 ms | |
 | CLS | 0.045 | 0 | |
-| Page weight | 702 KiB | 416 KiB | |
+| Page weight | 702 KiB | 590 KiB (HD photos; phones get 1000-px variants) | |
 
 \* Launch state = same build with `NEXT_PUBLIC_STAGING=false` and no `X-Robots-Tag`. Raw reports in `docs/lighthouse/`.
 Note: the simulated LCP is dominated by Next.js framework JavaScript in Lighthouse's model; the observed LCP on the built page is ~0.2 s. Vercel's CDN + Brotli will improve on the local gzip test server.

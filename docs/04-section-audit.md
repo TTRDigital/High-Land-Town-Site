@@ -11,14 +11,14 @@ What remains is the practice's own material, every file **upscaled 4x with Real-
 | Asset | Live original | Now | Used where |
 |---|---|---|---|
 | Storefront on Eastern Ave | 771 × 746 | 2400 / 1600 / 1000 px variants | Home hero (all breakpoints), About, Open Graph image, schema |
-| `firstvisit_photo1` (dentist treating) | 500 × 644 | 2000 × 2575 | Home "A new standard" band, Restorative hub + 6 restorative service pages, About "What to expect" |
+| `firstvisit_photo1` (dentist treating) | 500 × 644 | 2000 × 2575 (+ 1000 × 1288 for phones and small slots) | Home "A new standard" band, Restorative hub + 6 restorative service pages, About "What to expect" |
 | `firstvisit_photo2` (team member at work) | 303 × 401 | 1212 × 1604 | Home pillar "Care in Your Language", About "What to expect" |
 | `firstvisit_photo3` (team at the charting screen) | 303 × 236 | 1212 × 944 | Home pillar "Planned Before We Begin", Technology hub + 4 technology service pages, About |
 | `faq_photo` (two smiling team members) | 500 × 567 | 2000 × 2269 | Home "Smile Reimagined" steps band, General & Family hub + 5 general service pages |
 | 4 doctor portraits | 476 × 574 | 1200 × 1447 | Home doctor section, About team |
 | 32 before/after photos (14 cases) | 450 × 245 (two at 450 × 187 / 183) | 1350 × 735 (1350 × 561 / 549) | Home compare slider + gallery page; Case 11 "after" also as the Cosmetic hub / veneers / whitening photo and the home "Results You Can See" pillar |
-| Logo (header, footer) | 207 × 70 / 428 × 144 | 2x of the 335 × 114 PNG → WebP | Header, footer |
-| Map tile | 548 × 527 | 1096 × 1054 | Click-to-load map on home and contact |
+| Logo (header, footer) | 207 × 70 / 428 × 144 | 4x upscale, delivered at 144 px tall (3x the 48 px slot) as WebP | Header, footer |
+| Map tile | 548 × 527 | 1096 × 1054 (x4 model; the x2 model fails on odd tile heights) | Click-to-load map on home and contact |
 | 12 insurer logos | 212–277 px wide | unchanged (rendered at 32 px tall, so already 2–3x) | Insurance band, financial options |
 | 3 offer graphics (expired) | 1127 px wide | not rendered (text version with placeholder label) | Special offers page |
 

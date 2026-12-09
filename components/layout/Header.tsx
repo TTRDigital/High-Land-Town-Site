@@ -13,7 +13,7 @@ export function Header() {
     <header className="site-header sticky top-0 z-50 h-[72px] bg-offwhite/95 backdrop-blur supports-[backdrop-filter]:bg-offwhite/85 lg:h-[80px]">
       <div className="container-x flex h-full items-center justify-between gap-4">
         <Link href="/" className="flex shrink-0 items-center" aria-label={`${practice.name} home`}>
-          <Image src="/images/brand/logo.webp" alt="" width={207} height={70} priority className="h-10 w-auto lg:h-12" />
+          <Image src="/images/brand/logo.webp" alt="" width={423} height={144} priority className="h-10 w-auto lg:h-12" />
         </Link>
 
         {/* Desktop nav: hover / focus-within dropdowns, no JS */}
