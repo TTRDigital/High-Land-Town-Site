@@ -1,18 +1,18 @@
-import Image from "next/image";
-import { Section, SectionHeading } from "@/components/ui/Section";
 import { FaqList } from "@/components/Faq";
+import { practice } from "@/lib/data";
 import { homepageFaqs } from "@/lib/data";
 
 export function FaqSection() {
   return (
-    <Section id="faq" ariaLabelledBy="faq-title">
-      <div className="grid gap-10 lg:grid-cols-12">
-        <div className="lg:col-span-5">
-          <SectionHeading align="left" eyebrow="FAQ" id="faq-title" title="Questions before you book?" text="Answers about insurance, first visits, emergencies and comfort. Don't see yours? Call or send a message and we'll respond quickly." />
-          <Image src="/images/office/faq_photo.webp" alt="Highlandtown Dental Group team members" width={558} height={633} sizes="(min-width: 1024px) 400px, 100vw" className="hidden aspect-[4/3] w-full rounded-2xl object-cover shadow-card lg:block" />
+    <section className="section bg-offwhite" id="faq" aria-labelledby="faq-title">
+      <div className="container-x grid gap-10 lg:grid-cols-12">
+        <div className="lg:col-span-4">
+          <p className="eyebrow mb-3">FAQ</p>
+          <h2 id="faq-title" className="text-[1.75rem] sm:text-[2.25rem]">Questions before you book?</h2>
+          <p className="lead mt-4">Insurance, first visits, emergencies and comfort. Don&apos;t see yours? Call <a href={practice.phoneHref} className="underline underline-offset-2 hover:text-ink-900">{practice.phone}</a>.</p>
         </div>
-        <div className="lg:col-span-7"><FaqList faqs={homepageFaqs} /></div>
+        <div className="lg:col-span-8"><FaqList faqs={homepageFaqs} /></div>
       </div>
-    </Section>
+    </section>
   );
 }

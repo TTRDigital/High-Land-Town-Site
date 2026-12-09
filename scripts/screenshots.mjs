@@ -39,10 +39,11 @@ if (process.argv[1]?.endsWith("screenshots.mjs")) {
       const ctx = await b.newContext({ viewport: { width: w, height: w === 390 ? 844 : 900 }, deviceScaleFactor: 1 });
       const p = await ctx.newPage();
       await p.goto(`http://localhost:4173${path}`, { waitUntil: "networkidle" });
-      // Scroll through the page so lazy-loaded images are fetched before the capture.
-      await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } window.scrollTo(0, 0); });
+      // Scroll through the page so lazy-loaded images are fetched, then wait until every image has decoded.
+      await p.evaluate(async () => { document.documentElement.style.scrollBehavior = "auto"; for (let y = 0; y < document.body.scrollHeight; y += 400) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 80)); } window.scrollTo(0, 0); });
       await p.waitForLoadState("networkidle");
-      await p.waitForTimeout(300);
+      await p.evaluate(() => Promise.all([...document.images].map((i) => (i.complete ? Promise.resolve() : i.decode().catch(() => {})))));
+      await p.waitForTimeout(400);
       await p.screenshot({ path: `docs/screenshots/${name}-${w}.png`, fullPage: true });
       await ctx.close();
       console.log("saved", `docs/screenshots/${name}-${w}.png`);

@@ -1,22 +1,23 @@
 import Link from "next/link";
 import type { ComponentProps, ReactNode } from "react";
 
-type Variant = "primary" | "secondary" | "outline" | "ghost" | "white";
+type Variant = "primary" | "secondary" | "outline" | "outline-light" | "white" | "ghost";
 type Size = "sm" | "md" | "lg";
 
 const base =
-  "inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-[background-color,color,box-shadow,transform] duration-200 focus-visible:outline-3 focus-visible:outline-offset-3 active:translate-y-px whitespace-nowrap";
+  "inline-flex items-center justify-center gap-2 rounded-full font-medium transition-[background-color,color,border-color,transform] duration-200 active:translate-y-px whitespace-nowrap";
 const variants: Record<Variant, string> = {
-  primary: "bg-leaf-600 text-white hover:bg-leaf-700 shadow-[0_8px_20px_-8px_rgb(23_122_67_/_0.6)]",
-  secondary: "bg-harbor-700 text-white hover:bg-navy-900",
-  outline: "border-2 border-harbor-700 text-harbor-700 hover:bg-harbor-50",
-  ghost: "text-harbor-700 hover:bg-harbor-50",
-  white: "bg-white text-navy-900 hover:bg-mist shadow-card",
+  primary: "bg-slate-800 text-white hover:bg-slate-900",
+  secondary: "bg-ink-900 text-white hover:bg-black",
+  outline: "border border-ink-900/60 text-ink-900 hover:border-ink-900 hover:bg-white/60",
+  "outline-light": "border border-white/60 text-white hover:border-white hover:bg-white/10",
+  white: "bg-white text-ink-900 hover:bg-offwhite",
+  ghost: "text-ink-900 hover:bg-black/5",
 };
 const sizes: Record<Size, string> = {
   sm: "text-sm px-4 py-2",
   md: "text-[0.95rem] px-5 py-2.5",
-  lg: "text-base px-7 py-3.5",
+  lg: "text-base px-6 py-3",
 };
 
 type Props = {

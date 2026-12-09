@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { Phone, MapPin, Clock, Car } from "lucide-react";
+import { Phone, MapPin, Clock, Navigation } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/ui/Section";
 import { MapEmbed } from "@/components/MapEmbed";
 import { GhlFormPlaceholder } from "@/components/GhlFormPlaceholder";
 import { HoursTable } from "@/components/home/Contact";
@@ -21,38 +20,38 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Contact Us", path: "/conta
 export default function ContactPage() {
   return (
     <>
-      <PageHero eyebrow="Contact" title="Contact your dentist in Baltimore, Maryland" text="Call, request an appointment online or stop by our Eastern Avenue office." crumbs={crumbs} />
-      <Section>
-        <div className="grid gap-8 lg:grid-cols-12">
-          <div className="space-y-6 lg:col-span-5">
-            <div className="rounded-2xl bg-mist p-6">
-              <ul className="space-y-5">
-                <li className="flex items-start gap-3">
-                  <Phone className="mt-1 h-5 w-5 text-leaf-600" aria-hidden="true" />
-                  <div><p className="text-sm font-bold uppercase tracking-wider text-ink-500">Phone</p><a href={practice.phoneHref} className="text-2xl font-bold text-navy-900 hover:underline">{practice.phone}</a></div>
-                </li>
-                <li className="flex items-start gap-3">
-                  <MapPin className="mt-1 h-5 w-5 text-leaf-600" aria-hidden="true" />
-                  <div>
-                    <p className="text-sm font-bold uppercase tracking-wider text-ink-500">Address</p>
-                    <p className="font-semibold text-navy-900">{practice.address.street}<br />{practice.address.city}, {practice.address.regionShort} {practice.address.postalCode}</p>
-                    <a href={links.directions} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex items-center gap-1 text-sm text-harbor-700 underline underline-offset-2"><Car className="h-4 w-4" aria-hidden="true" /> Get directions</a>
-                  </div>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Clock className="mt-1 h-5 w-5 text-leaf-600" aria-hidden="true" />
-                  <div><p className="mb-1 text-sm font-bold uppercase tracking-wider text-ink-500">Hours</p><HoursTable /></div>
-                </li>
-              </ul>
-            </div>
-            <MapEmbed />
-            <p className="text-sm text-ink-500">
+      <PageHero eyebrow="Contact" title="Contact your dentist in Baltimore, Maryland" text="Call, request an appointment online or stop by our Eastern Avenue office." crumbs={crumbs} photo="rowhouses" />
+      <section className="section bg-offwhite">
+        <div className="container-x grid gap-10 lg:grid-cols-12 lg:gap-14">
+          <div className="lg:col-span-5">
+            <ul className="space-y-7">
+              <li className="flex gap-4">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-warm" aria-hidden="true"><Phone className="h-4 w-4" /></span>
+                <div className="pt-1"><p className="eyebrow">Phone</p><a href={practice.phoneHref} className="mt-1 block text-2xl text-ink-900 hover:underline">{practice.phone}</a></div>
+              </li>
+              <li className="flex gap-4">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-warm" aria-hidden="true"><MapPin className="h-4 w-4" /></span>
+                <div className="pt-1">
+                  <p className="eyebrow">Address</p>
+                  <p className="mt-1 text-ink-900">{practice.address.street}<br />{practice.address.city}, {practice.address.regionShort} {practice.address.postalCode}</p>
+                  <a href={links.directions} target="_blank" rel="noopener noreferrer" className="link-underline mt-3 text-ink-900 hover:text-slate-700"><Navigation className="h-3.5 w-3.5" aria-hidden="true" /> Get directions</a>
+                </div>
+              </li>
+              <li className="flex gap-4">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-warm" aria-hidden="true"><Clock className="h-4 w-4" /></span>
+                <div className="pt-1"><p className="eyebrow mb-2">Hours</p><HoursTable compact={false} /></div>
+              </li>
+            </ul>
+            <p className="mt-8 text-sm text-grey-600">
               Serving Baltimore and the surrounding areas, including {practice.serviceAreas.join(", ")}, Maryland. Se habla Español.
             </p>
           </div>
-          <div className="lg:col-span-7"><GhlFormPlaceholder /></div>
+          <div className="space-y-6 lg:col-span-7">
+            <MapEmbed />
+            <GhlFormPlaceholder />
+          </div>
         </div>
-      </Section>
+      </section>
       <JsonLd data={breadcrumbSchema(crumbs)} />
     </>
   );

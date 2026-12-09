@@ -2,11 +2,14 @@
 
 **Status:** built and pushed on branch `claude/epic-keller-73kcju`. Not deployed yet: connect this repo to a Vercel project (preset: Next.js) and the staging URL (e.g. highlandtown-dental.vercel.app) goes live with `noindex` + `X-Robots-Tag` on every page.
 
+## Design revision (2026-12-09)
+The first build was restyled to match the two inspiration builds (Ideal Dental Solutions and Valencia Dentistry): Urbanist type, warm greige/off-white surfaces, a deep harbor-slate dark tone, full-bleed photo heros and bands, photo-led cards, a draggable before/after compare slider, a Google-review rail, a floating Call / Book / Directions pill on phones and the dark "Book your visit" footer band. Every URL, all facts and all placeholders are unchanged; see `docs/02-design-plan.md` for the token table and section order.
+
 ## What changed vs. the old site
 
 **Design**
 - New identity built from their own logo: harbor navy + leaf green, one warm sand band for the offer. Fraunces headings, Manrope body, both self-hosted (no Google Fonts requests).
-- Homepage in the agreed order: hero (H1, phone, Book Now, proof chips) → trust bar → 6 service cards → doctors → new-patient offer → before/after slider → insurance wall → testimonials → FAQ → map/hours/contact form → final CTA. Sticky header, sticky Call / Book bar on phones.
+- Homepage (revised order): full-bleed photo hero → three-pillar intro → Baltimore photo band → 6 photo service cards → before/after compare slider → Dr. Barekatain → new-patient offer → Google review rail → insurance band → FAQ → three-step "Smile Reimagined" band → visit/map/form. Sticky header, floating Call / Book / Directions pill on phones.
 - One service template for all 18 services: intro, "when would I need it", 4 benefits, step-by-step process, 3 FAQs, patient review (where the live site has one), related services, CTA. Four category hubs.
 - Real content only: 4 doctor portraits, 14 real before/after cases, 12 insurer logos, 10 real patient quotes from the live site. Nothing invented; gaps are labelled placeholders.
 
@@ -14,14 +17,14 @@
 
 | | Live site (before) | Staging (after) | Launch state* |
 |---|---|---|---|
-| Performance | 82 | 90 (home) / 92 (service page) | 92 |
+| Performance | 82 | 93 (home) / 96 (service page) | 92 |
 | Accessibility | 90 | 100 | 100 |
 | Best practices | 75 | 100 | 100 |
 | SEO | 92 | 66 (noindex, by design) | 100 |
-| LCP | 2.3 s | 3.3 s simulated (0.2 s observed) | |
-| Total blocking time | 610 ms | 170 ms | |
+| LCP | 2.3 s | 3.1 s simulated (0.2 s observed) | |
+| Total blocking time | 610 ms | 120 ms | |
 | CLS | 0.045 | 0 | |
-| Page weight | 702 KiB | 437 KiB | |
+| Page weight | 702 KiB | 416 KiB | |
 
 \* Launch state = same build with `NEXT_PUBLIC_STAGING=false` and no `X-Robots-Tag`. Raw reports in `docs/lighthouse/`.
 Note: the simulated LCP is dominated by Next.js framework JavaScript in Lighthouse's model; the observed LCP on the built page is ~0.2 s. Vercel's CDN + Brotli will improve on the local gzip test server.

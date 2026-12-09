@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/ui/Section";
 import { FinalCta } from "@/components/FinalCta";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -43,12 +42,12 @@ export default async function PostPage({ params }: PageProps<"/[post]">) {
   };
   return (
     <>
-      <PageHero eyebrow={`Posted ${new Date(p.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}`} title={p.title} crumbs={crumbs} />
-      <Section size="narrow">
-        <article className="prose-site">
+      <PageHero eyebrow={`Posted ${new Date(p.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}`} title={p.title} crumbs={crumbs} photo="skyline" />
+      <section className="section bg-offwhite">
+        <article className="prose-site container-x max-w-3xl">
           {p.body.map((para, i) => <p key={i}>{renderInline(para)}</p>)}
         </article>
-      </Section>
+      </section>
       <FinalCta />
       <JsonLd data={[breadcrumbSchema(crumbs), article]} />
     </>

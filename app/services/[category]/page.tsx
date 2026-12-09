@@ -2,10 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { ArrowRight, Phone } from "lucide-react";
+import { Plus } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
-import { Section, SectionHeading } from "@/components/ui/Section";
-import { Button } from "@/components/ui/Button";
 import { FinalCta } from "@/components/FinalCta";
 import { ServiceTemplate } from "@/components/ServiceTemplate";
 import { JsonLd } from "@/components/JsonLd";
@@ -43,39 +41,46 @@ export default async function CategoryPage({ params }: PageProps<"/services/[cat
   const crumbs = [{ name: "Home", path: "/" }, { name: "Services", path: "/services/" }, { name: c.name, path: categoryPath(c) }];
   return (
     <>
-      <PageHero eyebrow={c.shortName} title={`${c.name} in Baltimore, MD`} text={c.tagline} crumbs={crumbs}>
+      <PageHero eyebrow={c.shortName} title={`${c.name} in Baltimore, MD`} text={c.tagline} crumbs={crumbs} photo="smiles">
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <Button href={links.book} size="lg">Book Now</Button>
-          <Button href={practice.phoneHref} variant="white" size="lg"><Phone className="h-4 w-4 text-leaf-600" aria-hidden="true" /> {practice.phone}</Button>
+          <Link href={links.book} className="inline-flex items-center justify-center rounded-full border border-white/70 px-6 py-3 text-[0.95rem] font-medium text-white hover:bg-white/10">Schedule Appointment</Link>
+          <a href={practice.phoneHref} className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-[0.95rem] font-medium text-ink-900 hover:bg-offwhite">Call {practice.phone}</a>
         </div>
       </PageHero>
-      <Section>
-        <div className="grid gap-10 lg:grid-cols-12">
+      <section className="section bg-offwhite">
+        <div className="container-x grid gap-10 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-7">
-            <p className="text-lg text-ink-700">{c.intro}</p>
-            <p className="mt-4 text-ink-700">
+            <p className="text-lg text-ink-800 sm:text-xl">{c.intro}</p>
+            <p className="mt-5 text-[0.95rem] text-grey-600 sm:text-base">
               Dr. Salar Barekatain and associates will assess your oral health, understand your goals and discuss suitable options. Expect precision, attention to detail and a plan that respects your budget and schedule.
             </p>
           </div>
           <div className="lg:col-span-5">
-            {c.image && <Image src={c.image} alt="" width={540} height={360} sizes="(min-width: 1024px) 420px, 100vw" className="aspect-[4/3] w-full rounded-2xl object-cover shadow-card" />}
+            {c.image && <Image src={c.image} alt="" width={540} height={360} sizes="(min-width: 1024px) 460px, 100vw" className="aspect-[4/3] w-full rounded-lg object-cover" />}
           </div>
         </div>
-      </Section>
-      <Section tone="mist">
-        <SectionHeading eyebrow={c.shortName} title={`${c.name} services`} />
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {list.map((s) => (
-            <li key={s.slug}>
-              <Link href={servicePath(s)} className="group flex h-full flex-col rounded-2xl bg-white p-6 shadow-card transition hover:-translate-y-0.5 hover:shadow-lift">
-                <h3 className="text-xl">{s.name}</h3>
-                <p className="mt-1.5 flex-1 text-sm text-ink-500">{s.tagline}</p>
-                <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-harbor-700 group-hover:underline">Learn more <ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </Section>
+      </section>
+      <section className="section bg-warm">
+        <div className="container-x">
+          <div className="mb-10 max-w-2xl">
+            <p className="eyebrow mb-3">{c.shortName}</p>
+            <h2 className="text-[1.75rem] sm:text-[2.25rem]">{c.name} services</h2>
+          </div>
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {list.map((s) => (
+              <li key={s.slug}>
+                <Link href={servicePath(s)} className="group flex h-full items-start justify-between gap-4 rounded-lg bg-offwhite p-6 transition hover:shadow-card">
+                  <span>
+                    <h3 className="text-lg">{s.name}</h3>
+                    <p className="mt-1.5 text-sm text-grey-600">{s.tagline}</p>
+                  </span>
+                  <Plus className="mt-1 h-4 w-4 shrink-0 text-grey-600 transition group-hover:rotate-90" aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
       <FinalCta />
       <JsonLd data={breadcrumbSchema(crumbs)} />
     </>

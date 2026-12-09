@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Plus } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/ui/Section";
 import { FinalCta } from "@/components/FinalCta";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -23,22 +22,26 @@ export default function ServicesPage() {
   return (
     <>
       <PageHero eyebrow="Services" title="Comprehensive dental care in Baltimore, MD" text={`Come to ${practice.name} for all of your oral health needs. Preventive, restorative, cosmetic and emergency care, under one roof.`} crumbs={crumbs} />
-      <Section>
-        <div className="space-y-12">
+      <section className="section bg-offwhite">
+        <div className="container-x space-y-16 lg:space-y-24">
           {categories.map((c) => (
-            <div key={c.slug} className="grid gap-6 lg:grid-cols-12">
+            <div key={c.slug} className="grid gap-8 lg:grid-cols-12 lg:gap-14">
               <div className="lg:col-span-4">
-                {c.image && <Image src={c.image} alt="" width={540} height={360} sizes="(min-width: 1024px) 340px, 100vw" className="mb-4 aspect-[3/2] w-full rounded-2xl object-cover shadow-card" />}
-                <h2 className="text-2xl"><Link href={categoryPath(c)} className="hover:underline">{c.name}</Link></h2>
-                <p className="mt-2 text-ink-500">{c.tagline}</p>
-                <Link href={categoryPath(c)} className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-harbor-700 hover:underline">Overview <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+                {c.image && <Image src={c.image} alt="" width={540} height={360} sizes="(min-width: 1024px) 380px, 100vw" className="mb-5 aspect-[4/3] w-full rounded-lg object-cover" />}
+                <p className="eyebrow mb-2">{c.shortName}</p>
+                <h2 className="text-2xl sm:text-3xl"><Link href={categoryPath(c)} className="hover:text-slate-700">{c.name}</Link></h2>
+                <p className="mt-3 text-[0.95rem] text-grey-600">{c.tagline}</p>
+                <Link href={categoryPath(c)} className="link-underline mt-5 text-ink-900 hover:text-slate-700">Overview <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
               </div>
-              <ul className="grid content-start gap-3 sm:grid-cols-2 lg:col-span-8">
+              <ul className="divide-y divide-grey-300/80 border-y border-grey-300/80 self-start lg:col-span-8">
                 {servicesInCategory(c.slug).map((s) => (
                   <li key={s.slug}>
-                    <Link href={servicePath(s)} className="flex h-full flex-col rounded-2xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:shadow-card">
-                      <span className="font-display text-lg text-navy-900">{s.name}</span>
-                      <span className="mt-1 text-sm text-ink-500">{s.tagline}</span>
+                    <Link href={servicePath(s)} className="group flex items-center justify-between gap-6 py-4 hover:text-slate-700">
+                      <span>
+                        <span className="block text-lg text-ink-900 group-hover:text-slate-700">{s.name}</span>
+                        <span className="block text-sm text-grey-600">{s.tagline}</span>
+                      </span>
+                      <Plus className="h-4 w-4 shrink-0 text-grey-600 transition group-hover:rotate-90" aria-hidden="true" />
                     </Link>
                   </li>
                 ))}
@@ -46,22 +49,21 @@ export default function ServicesPage() {
             </div>
           ))}
           {standalone.map((s) => (
-            <div key={s.slug} className="grid gap-6 lg:grid-cols-12">
+            <div key={s.slug} className="grid gap-8 lg:grid-cols-12 lg:gap-14">
               <div className="lg:col-span-4">
-                {s.image && <Image src={s.image} alt="" width={540} height={300} sizes="(min-width: 1024px) 340px, 100vw" className="mb-4 aspect-[3/2] w-full rounded-2xl object-cover shadow-card" />}
-                <h2 className="text-2xl"><Link href={servicePath(s)} className="hover:underline">{s.name}</Link></h2>
-                <p className="mt-2 text-ink-500">{s.tagline}</p>
+                {s.image && <Image src={s.image} alt="" width={540} height={300} sizes="(min-width: 1024px) 380px, 100vw" className="mb-5 aspect-[4/3] w-full rounded-lg object-cover" />}
+                <p className="eyebrow mb-2">Clear aligners</p>
+                <h2 className="text-2xl sm:text-3xl"><Link href={servicePath(s)} className="hover:text-slate-700">{s.name}</Link></h2>
+                <p className="mt-3 text-[0.95rem] text-grey-600">{s.tagline}</p>
               </div>
-              <div className="lg:col-span-8">
-                <Link href={servicePath(s)} className="flex flex-col rounded-2xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:shadow-card">
-                  <span className="text-ink-700">{s.intro}</span>
-                  <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-harbor-700">Learn about {s.name} <ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
-                </Link>
+              <div className="self-start lg:col-span-8">
+                <p className="text-[0.95rem] text-grey-600 sm:text-base">{s.intro}</p>
+                <Link href={servicePath(s)} className="link-underline mt-5 text-ink-900 hover:text-slate-700">Learn about {s.name} <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
               </div>
             </div>
           ))}
         </div>
-      </Section>
+      </section>
       <FinalCta />
       <JsonLd data={breadcrumbSchema(crumbs)} />
     </>

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { PageHero } from "@/components/PageHero";
-import { Section, SectionHeading } from "@/components/ui/Section";
 import { InsuranceWall } from "@/components/InsuranceWall";
 import { FinalCta } from "@/components/FinalCta";
 import { JsonLd } from "@/components/JsonLd";
@@ -20,35 +19,41 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Patient Resources", path: 
 export default function FinancialOptionsPage() {
   return (
     <>
-      <PageHero eyebrow="Patients" title="Financial options" text="Transparent fees, benefits verified before treatment, and flexible ways to pay." crumbs={crumbs} />
-      <Section>
-        <SectionHeading align="left" eyebrow="Insurance" title="PPO insurance plans we accept" />
-        <InsuranceWall compact />
-        <ul className="mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
-          {insurers.map((i) => <li key={i.name} className="rounded-lg bg-mist px-3 py-2 text-sm font-medium text-navy-900">{i.name}</li>)}
-        </ul>
-      </Section>
-      <Section tone="mist">
-        <div className="grid gap-8 lg:grid-cols-12">
+      <PageHero eyebrow="Patients" title="Financial options" text="Transparent fees, benefits verified before treatment, and flexible ways to pay." crumbs={crumbs} photo="garden" />
+      <section className="section on-dark bg-slate-900">
+        <div className="container-x">
+          <div className="mb-10 max-w-2xl">
+            <p className="eyebrow mb-3">Insurance</p>
+            <h2 className="text-[1.75rem] sm:text-[2.25rem]">PPO insurance plans we accept</h2>
+          </div>
+          <InsuranceWall compact />
+          <ul className="mt-8 grid gap-2 text-sm text-white/80 sm:grid-cols-2 lg:grid-cols-4">
+            {insurers.map((i) => <li key={i.name} className="border-b border-white/15 py-2">{i.name}</li>)}
+          </ul>
+        </div>
+      </section>
+      <section className="section bg-offwhite">
+        <div className="container-x grid gap-10 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-7">
-            <SectionHeading align="left" eyebrow="Payment" title="Ways to pay" />
-            <ul className="space-y-3 text-ink-700">
-              <li><strong className="text-navy-900">Co-pays and fee-for-service costs:</strong> we accept {paymentNotes.accepted.toLowerCase()}. {paymentNotes.notAccepted}.</li>
-              <li><strong className="text-navy-900">HSA and FSA:</strong> accepted, with receipts for employer reimbursement when requested at checkout.</li>
-              <li><strong className="text-navy-900">Financing:</strong> we work with the third-party financing group CareCredit® for larger cases.</li>
+            <p className="eyebrow mb-3">Payment</p>
+            <h2 className="text-[1.75rem] sm:text-[2.25rem]">Ways to pay</h2>
+            <ul className="mt-6 divide-y divide-grey-300/80 border-y border-grey-300/80 text-[0.95rem] text-grey-600">
+              <li className="py-4"><strong className="block text-ink-900">Co-pays and fee-for-service costs</strong>We accept {paymentNotes.accepted.toLowerCase()}. {paymentNotes.notAccepted}.</li>
+              <li className="py-4"><strong className="block text-ink-900">HSA and FSA</strong>Accepted, with receipts for employer reimbursement when requested at checkout.</li>
+              <li className="py-4"><strong className="block text-ink-900">Financing</strong>We work with the third-party financing group CareCredit® for larger cases.</li>
             </ul>
-            <p className="mt-6 text-ink-700">
-              If you have any questions regarding your budget and costs for your dental care, call us at <a className="font-semibold text-harbor-700 underline underline-offset-2" href={practice.phoneHref}>{practice.phone}</a>. Dr. Salar Barekatain and associates will also go over any concerns you may have about costs during your initial consultation.
+            <p className="mt-6 text-[0.95rem] text-grey-600">
+              If you have any questions regarding your budget and costs for your dental care, call us at <a className="text-ink-900 underline underline-offset-2" href={practice.phoneHref}>{practice.phone}</a>. Dr. Salar Barekatain and associates will also go over any concerns you may have about costs during your initial consultation.
             </p>
           </div>
           <div className="lg:col-span-5">
-            <a href={paymentNotes.careCreditUrl} target="_blank" rel="noopener noreferrer" className="flex flex-col items-center rounded-2xl bg-white p-8 text-center shadow-card hover:shadow-lift">
+            <a href={paymentNotes.careCreditUrl} target="_blank" rel="noopener noreferrer" className="flex flex-col items-center rounded-lg bg-warm p-10 text-center transition hover:shadow-card">
               <Image src={paymentNotes.careCreditLogo} alt="CareCredit" width={220} height={60} className="h-12 w-auto" />
-              <span className="mt-4 text-sm text-ink-500">Apply for CareCredit financing (opens carecredit.com)</span>
+              <span className="mt-4 text-sm text-grey-600">Apply for CareCredit financing (opens carecredit.com)</span>
             </a>
           </div>
         </div>
-      </Section>
+      </section>
       <FinalCta />
       <JsonLd data={breadcrumbSchema(crumbs)} />
     </>

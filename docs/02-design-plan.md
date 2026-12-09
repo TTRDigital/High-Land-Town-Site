@@ -1,40 +1,41 @@
 # Highlandtown Dental Group – Design Plan (one page)
 
-**Positioning:** "Your neighborhood dentist on Eastern Avenue." Warm, modern, Baltimore-local, bilingual-friendly. Same structure and polish as the Ideal Dental build (sticky header, editorial hero, trust bar, cards, B/A slider, FAQ, 3-step CTA, dark footer) but Highlandtown's own identity: harbor blue + leaf green from their logo, not Ideal's cream/orange.
+> **Revised 2026-12-09.** The first build used a navy/green, serif-led look. Kia's feedback: it read as old-school and did not resemble the two inspiration builds, https://ideal-dental-solutions.vercel.app/ and https://valencia-dentistry-git-claude-preview-audit-ttr15.vercel.app/. This revision adopts their design language outright (one light sans, warm neutral surfaces, photo-led full-bleed sections, pill buttons, underlined uppercase links, floating mobile pill bar) with Highlandtown's own logo, photos, copy and a deep harbor-slate dark tone instead of Valencia's olive.
+
+**Positioning:** "Your neighborhood dentist on Eastern Avenue." Calm, editorial, Baltimore-local, bilingual-friendly.
 
 ## Brand
 | Token | Value | Use |
 |---|---|---|
-| Navy 900 | `#0B2E4A` | hero/footer backgrounds, headings on light |
-| Harbor 700 | `#12476E` | section panels, secondary buttons |
-| Harbor 500 | `#1F7AC2` | links, icons, hover (from logo swoosh) |
-| Leaf 600 | `#1E8E4E` | primary CTA ("Book Now"), checkmarks (white text 4.7:1) |
-| Leaf 100 | `#E3F4EA` | badges, light accents |
-| Mist | `#F4F8FA` | alternating section background |
-| Ink | `#15202B` | body text |
-| Sand | `#F7F1E8` | one warm band (offer section) so the page isn't all cool tones |
+| Warm | `#E6E2DA` | main section surface (greige) |
+| Off-white | `#F7F5EF` | header, alternate sections, cards |
+| Slate 900 / 800 | `#27414F` / `#2F4C5C` | dark sections, footer, primary buttons, overlays (derived from the logo blue) |
+| Sage 300 | `#BCD3C1` | accent on dark (eyebrows, em text, icons) |
+| Ink 900 / Grey 600 | `#2E2E2E` / `#5E5E57` | headings and body |
+| Grey 300 | `#C8C6BE` | hairline dividers |
 
-**Type:** Headings **Fraunces** (warm serif, optical sizing; distinct from Ideal's Urbanist and the old Playfair). Body/UI **Manrope**. Both self-hosted through next/font (no Google hotlink). Scale: 56/44/32/24 headings, 17 px body on desktop, 16 px mobile.
+**Type:** **Urbanist** everywhere (300–600), self-hosted through next/font. Headings regular weight, modest sizes (H1 54/36 px, H2 36/28 px), 11 px tracked uppercase eyebrows. Radii 10 px; buttons are pills.
 
-**Imagery:** real storefront photo (hero), 4 real doctor portraits, 14 real before/after cases, real insurance logos, existing service photos. Rounded-2xl cards, soft shadows, subtle green/blue gradient accents. Lucide icons.
+**Imagery:** the practice's own photos: four 1920-px Baltimore banner photos from the live site (hero, "new standard" band, inner-page heroes, steps band), storefront (mobile hero), 4 doctor portraits, 14 before/after cases, service and office photos, 12 insurer logos (white, on the slate band).
 
 ## Homepage (in order)
-1. **Sticky header** – logo, 6 nav items (About, Services ▾, Patient Resources ▾, Gallery, Reviews, Contact), phone, green "Book Now". Mobile: hamburger + sticky bottom bar **Call | Book**.
-2. **Hero** – H1 "Dentists in Baltimore, MD" + "Comfort. Clarity. Lasting Results." (their line), 2-sentence subcopy, Book Now + call 410-327-5488, 3 proof chips (4.8★ · 822 reviews, Same-day emergencies, Se habla Español). Storefront photo.
-3. **Trust bar** – 4.8★ Google rating · Accepting new patients · 16 PPO plans accepted · Mon–Fri hours.
-4. **Services grid** – 6 featured cards (Implants, Crowns, Whitening, Veneers, Invisalign, Emergency) + "View all 20 services".
-5. **Meet the doctors** – Dr. Barekatain featured, 3 associates in a row, link to About.
-6. **New-patient offer** – warm "Sand" band. $99 exam + X-rays as **placeholder marked "confirm current offer"** (live offer expired 8/31/2024).
-7. **Before & after** – slider with 6 of the 14 real cases, link to Gallery.
-8. **Insurance & financing** – logo wall (12 logos) + text list of remaining 4, CareCredit, HSA/FSA, "no checks".
-9. **Testimonials** – 5 real homepage reviews, star marks, "Read more / Write a review" (links to Google).
-10. **FAQ** – their 4 existing FAQs + 2 more (emergencies, Spanish) → FAQPage schema.
-11. **Map, hours & contact** – embedded map (lazy, click-to-load), hours table, address, phone, GoHighLevel form placeholder.
-12. **Final CTA** – navy band "Ready for a healthier smile?" Book Now + Call.
-Footer: NAP, hours, service links, social, Invisalign trademark line, Privacy/Cookie links, "Staging – not live" badge.
+1. **Header** (80 px, off-white) – logo, uppercase nav (About, Services ▾, Patients ▾, Gallery, Contact), underlined "Schedule Appointment", phone. Mobile: phone icon + hamburger, and a floating dark pill bar **Call | Book a visit | Directions**.
+2. **Hero** – full-bleed photo under a slate wash, Google-rating chip, "The Art of Beautiful, Healthy Smiles", one line of subcopy, outline "Schedule Appointment" + white "Call 410-327-5488". On mobile the storefront photo sits above a dark copy panel.
+3. **"Exceptional Smiles. Only at Highlandtown Dental Group."** – centered heading and three edge-to-edge photo columns (planned before we begin / built to last / care in your language).
+4. **Photo band** – Baltimore rowhouses, "A new standard in Baltimore dentistry", underlined "Schedule a consultation".
+5. **Services** – six photo cards (eyebrow, name, +) and "Explore all our services".
+6. **Before and after** – draggable compare slider (keyboard accessible) with a six-case thumbnail picker; link to the full gallery.
+7. **Meet Dr. Barekatain** – copy left, large portrait right, "Book a visit" + "More about the practice"; the three associates in a quiet row.
+8. **New-patient offer** – slim band between hairlines; the $99 offer stays a marked placeholder.
+9. **Reviews** – "Trusted by Baltimore families", 4.8 Google badge, horizontal scroll-snap rail of review cards with the Google mark.
+10. **Insurance & financing** – dark slate band: 16 PPO plans, white logo wall, HSA/FSA, CareCredit, no checks.
+11. **FAQ** – hairline accordion (6 questions) → FAQPage schema.
+12. **Smile Reimagined** – centered CTA fading into a three-step photo band (book / transform / feel the difference).
+13. **Visit** – address, phone, hours, directions + booking buttons, click-to-load map, GoHighLevel form placeholder.
+Footer: dark slate "Book your visit at Highlandtown Dental Group." band, four link columns, hours and location, social, trademark line, Privacy/Cookie links, "Staging preview" label.
 
 ## Templates
-- **Service page** (20 pages, one template): breadcrumb, H1 + intro (rewritten from live copy), 4 benefits, "What to expect" 3–4 steps, FAQ (3), related services, CTA. Category pages list their sub-services.
+- **Service page** (18 pages, one template): photo hero with breadcrumb, intro + "when would I need it", photo + benefits aside, hairline step grid, FAQ, patient review, related services, quiet closing CTA. Category pages list their sub-services.
 - **About, Contact, Patient Resources hub, Financial Options, Patient Forms, Gallery, Reviews, Special Offers, Blog index + 2 posts, Privacy, Cookie Policy** – simple content template.
 - All 39 live URLs kept with trailing slashes. Proposed: `/services-frame-2/` and `/category/uncategorized/` kept but served as thin pages that redirect (vercel.json 301) to /services/ and /patient-resources/blog/ — say if you'd rather keep them as real pages.
 

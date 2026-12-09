@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/home/Hero";
-import { TrustBar } from "@/components/home/TrustBar";
+import { Pillars } from "@/components/home/Pillars";
+import { PhotoBand } from "@/components/home/PhotoBand";
 import { ServicesGrid } from "@/components/home/ServicesGrid";
+import { Gallery } from "@/components/home/Gallery";
 import { Doctors } from "@/components/home/Doctors";
 import { Offer } from "@/components/home/Offer";
-import { Gallery } from "@/components/home/Gallery";
-import { Insurance } from "@/components/home/Insurance";
 import { Reviews } from "@/components/home/Reviews";
+import { Insurance } from "@/components/home/Insurance";
 import { FaqSection } from "@/components/home/FaqSection";
+import { Steps } from "@/components/home/Steps";
 import { ContactSection } from "@/components/home/Contact";
-import { FinalCta } from "@/components/FinalCta";
 import { JsonLd } from "@/components/JsonLd";
 import { faqSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/site";
@@ -26,16 +27,24 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <TrustBar />
+      <Pillars />
+      <PhotoBand
+        image="/images/office/banner-rowhouses.webp"
+        imageMobile="/images/office/banner-rowhouses-960.webp"
+        title="A new standard in Baltimore dentistry"
+        text="It's not just about teeth. It's about the confidence a healthy smile gives you every day."
+        cta="Schedule a consultation"
+        href="#contact"
+      />
       <ServicesGrid />
+      <Gallery />
       <Doctors />
       <Offer />
-      <Gallery />
-      <Insurance />
       <Reviews />
+      <Insurance />
       <FaqSection />
+      <Steps />
       <ContactSection />
-      <FinalCta />
       <JsonLd data={faqSchema(homepageFaqs)} />
     </>
   );

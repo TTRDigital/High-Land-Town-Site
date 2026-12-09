@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Manrope } from "next/font/google";
+import { Urbanist } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -9,9 +9,7 @@ import { dentistSchema } from "@/lib/schema";
 import { practice } from "@/lib/data";
 import { siteUrl, isStaging } from "@/lib/site";
 
-// "optional": on a slow first visit the body falls back to a metric-matched system font instead of repainting late (keeps LCP early).
-const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "optional" });
-const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", display: "swap", weight: ["400", "500", "600"] });
+const urbanist = Urbanist({ subsets: ["latin"], variable: "--font-urbanist", display: "swap", weight: ["300", "400", "500", "600"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -22,13 +20,13 @@ export const metadata: Metadata = {
   icons: { icon: "/favicon.ico" },
 };
 
-export const viewport: Viewport = { themeColor: "#0b2e4a", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#f7f5ef", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${manrope.variable} ${fraunces.variable} h-full`}>
+    <html lang="en" className={`${urbanist.variable} h-full`}>
       <body className="flex min-h-full flex-col">
-        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-navy-900 focus:px-4 focus:py-2 focus:text-white">
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-slate-900 focus:px-4 focus:py-2 focus:text-white">
           Skip to content
         </a>
         <Header />
