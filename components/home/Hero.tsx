@@ -31,7 +31,7 @@ export function Hero() {
 
       <div className="container-x relative pb-10 pt-8 lg:pb-20 lg:pt-44">
         <div className="max-w-xl">
-          <p className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3 py-1 text-xs text-white/90 backdrop-blur">
+          <p className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-slate-900/40 px-3 py-1 text-xs text-white/90">
             <Stars count={5} label={`${practice.rating.value} out of 5 stars`} />
             {practice.rating.value} · {practice.rating.count}+ Google reviews
           </p>

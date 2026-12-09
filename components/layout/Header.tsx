@@ -10,7 +10,7 @@ const navLink = "inline-flex items-center gap-1 px-3 py-2 text-[12px] font-semib
 
 export function Header() {
   return (
-    <header className="site-header sticky top-0 z-50 h-[72px] bg-offwhite/95 backdrop-blur supports-[backdrop-filter]:bg-offwhite/85 lg:h-[80px]">
+    <header className="site-header sticky top-0 z-50 h-[72px] bg-offwhite/95 lg:h-[80px]">
       <div className="container-x flex h-full items-center justify-between gap-4">
         <Link href="/" className="flex shrink-0 items-center" aria-label={`${practice.name} home`}>
           <Image src="/images/brand/logo.webp" alt="" width={423} height={144} priority className="h-10 w-auto lg:h-12" />

@@ -7,7 +7,7 @@ import { links } from "@/lib/site";
 export function MobileBar() {
   const item = "flex flex-col items-center justify-center gap-0.5 rounded-full py-2 text-[11px] font-medium text-white/90";
   return (
-    <div className="fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 rounded-full bg-slate-900/95 p-1.5 shadow-lift backdrop-blur lg:hidden" role="region" aria-label="Quick actions">
+    <div className="fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 rounded-full bg-slate-900 p-1.5 shadow-lift lg:hidden" role="region" aria-label="Quick actions">
       <div className="grid grid-cols-3 items-center">
         <a href={practice.phoneHref} className={item}>
           <Phone className="h-4 w-4 text-sage-300" aria-hidden="true" /> Call
