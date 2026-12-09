@@ -6,15 +6,14 @@ import { links } from "@/lib/site";
 
 /**
  * Full-bleed hero on the practice's own storefront (Real-ESRGAN 4x from the live site's 771px original, served at
- * 1000 / 1600 / 2400 px). The <img> src is the phone file so Next's preload hits the file phones paint first (LCP).
+ * 1000 px for phones, and 1600 / 2400 px chosen by the browser from a srcset by viewport width and pixel density). The <img> src is the phone file so Next's preload hits the file phones paint first (LCP).
  */
 export function Hero() {
   return (
     <section className="on-dark relative isolate overflow-hidden bg-slate-900 lg:flex lg:min-h-[680px] lg:items-end" aria-labelledby="hero-title">
       <div className="relative aspect-[4/3] w-full sm:aspect-[16/9] lg:absolute lg:inset-0 lg:aspect-auto lg:h-full">
         <picture>
-          <source media="(min-width: 1280px)" srcSet="/images/office/storefront-2400.webp" width={2400} height={2322} />
-          <source media="(min-width: 641px)" srcSet="/images/office/storefront-1600.webp" width={1600} height={1548} />
+          <source media="(min-width: 641px)" srcSet="/images/office/storefront-1600.webp 1600w, /images/office/storefront-2400.webp 2400w" sizes="100vw" width={1600} height={1548} />
           <Image
             src="/images/office/storefront-1000.webp"
             alt={`${practice.name} on Eastern Avenue in Baltimore`}
