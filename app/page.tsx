@@ -30,9 +30,9 @@ export default function HomePage() {
       <Pillars />
       <PhotoBand
         image="/images/office/firstvisit_photo1.webp"
-        imageMobile="/images/office/firstvisit_photo1-1000.webp"
-        width={2000}
-        height={2575}
+        imageMobile="/images/office/firstvisit_photo1-800.webp"
+        width={1044}
+        height={1344}
         alt="A Highlandtown Dental Group dentist treating a patient"
         position="50% 20%"
         title="A new standard in Baltimore dentistry"

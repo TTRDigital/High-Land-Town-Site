@@ -20,7 +20,7 @@ export function Steps() {
         <Link href={links.book} className="mt-7 inline-flex items-center gap-2 rounded-md border border-ink-900/60 px-6 py-3 text-[0.95rem] font-medium text-ink-900 hover:bg-white/60">Schedule a Consultation <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
       </div>
       <div className="on-dark relative mt-12 sm:mt-16">
-        <Image src="/images/office/faq_photo.webp" alt="" width={2000} height={2269} sizes="100vw" className="absolute inset-0 -z-10 h-full w-full object-cover object-[50%_30%]" />
+        <Image src="/images/office/faq_photo.webp" alt="" width={1395} height={1582} sizes="100vw" className="absolute inset-0 -z-10 h-full w-full object-cover object-[50%_30%]" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-warm via-slate-900/45 to-slate-900/90" aria-hidden="true" />
         <ol className="container-x grid gap-8 pb-16 pt-44 sm:grid-cols-3 sm:gap-6 sm:pb-20 sm:pt-64">
           {steps.map((s, i) => (

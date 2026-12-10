@@ -35,7 +35,7 @@ export function pageMetadata(opts: { title: string; description: string; path: s
       siteName: practice.name,
       type: "website",
       locale: "en_US",
-      images: [{ url: opts.image ?? "/images/office/storefront-1600.webp" }],
+      images: [{ url: opts.image ?? "/images/office/storefront-1542.webp" }],
     },
     // Staging: never let this site compete with the live site.
     robots: isStaging ? { index: false, follow: false, noarchive: true, googleBot: { index: false, follow: false } } : { index: true, follow: true },

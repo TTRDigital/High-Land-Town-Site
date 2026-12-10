@@ -6,23 +6,23 @@ Audited 2026-12-09 against the current build (41 generated pages, 39 inventoried
 
 **Source of truth:** the live site serves 38 images in total. Of these, 8 banner photos (`banner-*.webp`) and 6 service photos (`services/*.webp`) plus `misc/invisalign.jpg` were vendor stock (DentalQore theme assets, identical files on other DentalQore client sites). All 15 were **deleted** from the repo and no longer appear anywhere.
 
-What remains is the practice's own material, every file **upscaled 4x with Real-ESRGAN (RealESRGAN_x4plus, CPU)** from the only originals that exist, then downsized with Lanczos to a sensible delivery width and re-encoded as WebP q82:
+What remains is the practice's own material, every file **upscaled with Real-ESRGAN (realesr-general-x4v3, CPU)** from the only originals that exist, then downsized with Lanczos to 2x–3x of the original and re-encoded as WebP q85. The first pass used the x4plus model and produced painterly, over-sharpened skin and fabric; it was rejected and every image was regenerated with the general model, blended 80–85 % with a plain Lanczos resize on photos with faces (portraits, office photos) and 100 % on the storefront, gallery, map and logos, which keeps detail natural rather than synthetic:
 
 | Asset | Live original | Now | Used where |
 |---|---|---|---|
-| Storefront on Eastern Ave | 771 × 746 | 2400 / 1600 / 1000 px variants | Home hero (all breakpoints), About, Open Graph image, schema |
-| `firstvisit_photo1` (dentist treating) | 500 × 644 | 2000 × 2575 (+ 1000 × 1288 for phones and small slots) | Home "A new standard" band, Restorative hub + 6 restorative service pages, About "What to expect" |
-| `firstvisit_photo2` (team member at work) | 303 × 401 | 1212 × 1604 | Home pillar "Care in Your Language", About "What to expect" |
-| `firstvisit_photo3` (team at the charting screen) | 303 × 236 | 1212 × 944 | Home pillar "Planned Before We Begin", Technology hub + 4 technology service pages, About |
-| `faq_photo` (two smiling team members) | 500 × 567 | 2000 × 2269 | Home "Smile Reimagined" steps band, General & Family hub + 5 general service pages |
-| 4 doctor portraits | 476 × 574 | 1200 × 1447 | Home doctor section, About team |
-| 32 before/after photos (14 cases) | 450 × 245 (two at 450 × 187 / 183) | 1350 × 735 (1350 × 561 / 549) | Home compare slider + gallery page; Case 11 "after" also as the Cosmetic hub / veneers / whitening photo and the home "Results You Can See" pillar |
-| Logo (header, footer) | 207 × 70 / 428 × 144 | 4x upscale, delivered at 144 px tall (3x the 48 px slot) as WebP | Header, footer |
-| Map tile | 548 × 527 | 1096 × 1054 (x4 model; the x2 model fails on odd tile heights) | Click-to-load map on home and contact |
+| Storefront on Eastern Ave | 771 × 746 | 1542 × 1492 (+ 1000 × 968 for phones) | Home hero (all breakpoints), About, Open Graph image, schema |
+| `firstvisit_photo1` (dentist treating) | 500 × 644 | 1044 × 1344 (+ 835 × 1075 for phones and small slots) | Home "A new standard" band, Restorative hub + 6 restorative service pages, About "What to expect" |
+| `firstvisit_photo2` (team member at work) | 303 × 401 | 909 × 1203 | Home pillar "Care in Your Language", About "What to expect" |
+| `firstvisit_photo3` (team at the charting screen) | 303 × 236 | 909 × 708 | Home pillar "Planned Before We Begin", Technology hub + 4 technology service pages, About |
+| `faq_photo` (two smiling team members) | 500 × 567 | 1395 × 1582 | Home "Smile Reimagined" steps band, General & Family hub + 5 general service pages |
+| 4 doctor portraits | 476 × 574 | 952 × 1148 | Home doctor section, About team |
+| 32 before/after photos (14 cases) | 450 × 245 (two at 450 × 187 / 183) | 1125 × 612 (1125 × 468 / 458) | Home compare slider + gallery page; Case 11 "after" also as the Cosmetic hub / veneers / whitening photo and the home "Results You Can See" pillar |
+| Logo (header, footer) | 207 × 70 / 428 × 144 | general-x4v3 upscale, delivered at 144 px tall (3x the 48 px slot) as WebP | Header, footer |
+| Map tile | 548 × 527 | 1096 × 1054 | Click-to-load map on home and contact |
 | 12 insurer logos | 212–277 px wide | unchanged (rendered at 32 px tall, so already 2–3x) | Insurance band, financial options |
 | 3 offer graphics (expired) | 1127 px wide | not rendered (text version with placeholder label) | Special offers page |
 
-Verification: before/after crops in `/tmp/.../upscale/cmp-*.png` were compared by eye; the sign lettering and portrait detail are clean, with no halo or "plastic skin" artefacts. Each `<Image>` now declares the real natural size so Next computes the right aspect box.
+Verification: contact sheets of all 44 regenerated files (portraits, office, gallery, logos) were compared against the originals and the rejected x4plus output by eye; skin, hair and fabric now read as photographs, the sign lettering is clean, and there is no halo or painterly smoothing. Each `<Image>` now declares the real natural size so Next computes the right aspect box.
 
 **Not available anywhere:** per-treatment clinical photos (implants, whitening etc.), treatment-room/wide office shots, children or family patients. Rather than fake them, the six service cards on the home page are typographic, inner-page heroes are a plain warm band, and the Invisalign page has no photo. These are listed under "Media" in `docs/03-staging-report.md` as things to request from the practice.
 

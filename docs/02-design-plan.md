@@ -16,7 +16,7 @@
 
 **Type:** **Urbanist** everywhere (300–600), self-hosted through next/font. Headings regular weight, modest sizes (H1 54/36 px, H2 36/28 px), 11 px tracked uppercase eyebrows. Radii 10 px; buttons are pills.
 
-**Imagery:** the practice's own photos only, upscaled 4x with Real-ESRGAN: storefront (hero, About, OG), three first-visit photos and the team photo (home bands, pillars, category/service asides, About), four portraits, 14 before/after cases. No stock photography; where no real photo fits (service cards, inner-page heroes, Invisalign) the section is typographic.
+**Imagery:** the practice's own photos only, upscaled 2x–3x with Real-ESRGAN (general-x4v3): storefront (hero, About, OG), three first-visit photos and the team photo (home bands, pillars, category/service asides, About), four portraits, 14 before/after cases. No stock photography; where no real photo fits (service cards, inner-page heroes, Invisalign) the section is typographic.
 
 ## Homepage (in order)
 1. **Header** (80 px, off-white) – logo, uppercase nav (About, Services ▾, Patients ▾, Gallery, Contact), underlined "Schedule Appointment", phone. Mobile: phone icon + hamburger, and a floating dark pill bar **Call | Book a visit | Directions**.

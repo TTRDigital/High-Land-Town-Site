@@ -17,7 +17,7 @@ export function dentistSchema() {
     name: practice.name,
     url: siteUrl,
     telephone: `+1-${practice.phone}`,
-    image: abs("/images/office/storefront-1600.webp"),
+    image: abs("/images/office/storefront-1542.webp"),
     logo: abs(practice.logo),
     priceRange: "$$",
     address: {

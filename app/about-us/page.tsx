@@ -42,7 +42,7 @@ export default function AboutPage() {
             <div className="mt-7"><Button href="/contact-us/">Plan your first visit</Button></div>
           </div>
           <div className="lg:col-span-6">
-            <Image src="/images/office/storefront-1600.webp" alt={`${practice.name} office exterior on Eastern Avenue`} width={1600} height={1548} sizes="(min-width: 1024px) 600px, 100vw" className="aspect-[4/3] w-full rounded-lg object-cover" />
+            <Image src="/images/office/storefront-1542.webp" alt={`${practice.name} office exterior on Eastern Avenue`} width={1542} height={1492} sizes="(min-width: 1024px) 600px, 100vw" className="aspect-[4/3] w-full rounded-lg object-cover" />
           </div>
         </div>
         <ul className="container-x mt-16 grid gap-8 border-t border-grey-300/70 pt-12 sm:grid-cols-2 lg:grid-cols-4">
@@ -66,7 +66,7 @@ export default function AboutPage() {
           <ul className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
             {team.map((d) => (
               <li key={d.slug}>
-                <Image src={d.photo} alt={`Dr. ${d.name}`} width={1200} height={1447} sizes="(min-width: 1024px) 300px, (min-width: 640px) 50vw, 100vw" className="aspect-[4/5] w-full rounded-lg object-cover object-top" />
+                <Image src={d.photo} alt={`Dr. ${d.name}`} width={952} height={1148} sizes="(min-width: 1024px) 300px, (min-width: 640px) 50vw, 100vw" className="aspect-[4/5] w-full rounded-lg object-cover object-top" />
                 <p className="eyebrow mt-5">{d.role}</p>
                 <h3 className="mt-1 text-xl">Dr. {d.name}{d.credentials ? `, ${d.credentials}` : ""}</h3>
                 <p className="mt-2 text-sm text-grey-600">{d.bio}</p>
@@ -91,9 +91,9 @@ export default function AboutPage() {
             <div className="mt-7"><Button href="/patient-resources/patient-forms/" variant="outline">New patient forms</Button></div>
           </div>
           <div className="grid grid-cols-2 gap-3 lg:col-span-7">
-            <Image src="/images/office/firstvisit_photo1-1000.webp" alt="A Highlandtown Dental Group dentist treating a patient" width={1000} height={1288} sizes="(min-width: 1024px) 340px, 50vw" className="row-span-2 h-full w-full rounded-lg object-cover" />
-            <Image src="/images/office/firstvisit_photo2.webp" alt="A team member preparing instruments in a treatment room" width={1212} height={1604} sizes="(min-width: 1024px) 320px, 50vw" className="h-full w-full rounded-lg object-cover" />
-            <Image src="/images/office/firstvisit_photo3.webp" alt="Two team members beside the digital charting screen" width={1212} height={944} sizes="(min-width: 1024px) 320px, 50vw" className="h-full w-full rounded-lg object-cover" />
+            <Image src="/images/office/firstvisit_photo1-800.webp" alt="A Highlandtown Dental Group dentist treating a patient" width={835} height={1075} sizes="(min-width: 1024px) 340px, 50vw" className="row-span-2 h-full w-full rounded-lg object-cover" />
+            <Image src="/images/office/firstvisit_photo2.webp" alt="A team member preparing instruments in a treatment room" width={909} height={1203} sizes="(min-width: 1024px) 320px, 50vw" className="h-full w-full rounded-lg object-cover" />
+            <Image src="/images/office/firstvisit_photo3.webp" alt="Two team members beside the digital charting screen" width={909} height={708} sizes="(min-width: 1024px) 320px, 50vw" className="h-full w-full rounded-lg object-cover" />
           </div>
         </div>
       </section>

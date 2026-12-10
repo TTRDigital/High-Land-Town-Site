@@ -4,9 +4,9 @@ import { practice } from "@/lib/data";
 
 /** Three real photos from the practice, each matched to the claim beside it. */
 const pillars = [
-  { img: "/images/office/firstvisit_photo3.webp", w: 1212, h: 944, alt: "Two Highlandtown Dental Group team members beside the digital charting screen", title: "Planned Before We Begin", text: "Digital X-rays, CBCT imaging and iTero® scanning let you see what we see before any treatment starts." },
-  { img: "/images/gallery/case-11-after.webp", w: 1350, h: 735, alt: "A real Highlandtown Dental Group patient's smile after treatment", title: "Results You Can See", text: "Real patient results from our own office. Crowns, implants and veneers planned to look natural and last for years." },
-  { img: "/images/office/firstvisit_photo2.webp", w: 1212, h: 1604, alt: "A Highlandtown Dental Group team member at work in a treatment room", title: "Care in Your Language", text: "Four providers, including an endodontist, with forms and care available in English and Spanish." },
+  { img: "/images/office/firstvisit_photo3.webp", w: 909, h: 708, alt: "Two Highlandtown Dental Group team members beside the digital charting screen", title: "Planned Before We Begin", text: "Digital X-rays, CBCT imaging and iTero® scanning let you see what we see before any treatment starts." },
+  { img: "/images/gallery/case-11-after.webp", w: 1125, h: 612, alt: "A real Highlandtown Dental Group patient's smile after treatment", title: "Results You Can See", text: "Real patient results from our own office. Crowns, implants and veneers planned to look natural and last for years." },
+  { img: "/images/office/firstvisit_photo2.webp", w: 909, h: 1203, alt: "A Highlandtown Dental Group team member at work in a treatment room", title: "Care in Your Language", text: "Four providers, including an endodontist, with forms and care available in English and Spanish." },
 ];
 
 export function Pillars() {

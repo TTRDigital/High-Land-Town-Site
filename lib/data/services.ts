@@ -11,8 +11,8 @@ export const categories: ServiceCategory[] = [
     metaDescription: "Family dentist in Baltimore, MD for kids (8+), adults and seniors: checkups, cleanings, emergencies, TMJ care and extractions. Call 410-327-5488.",
     image: "/images/office/faq_photo.webp",
     imageAlt: "Two smiling Highlandtown Dental Group team members",
-    imageWidth: 2000,
-    imageHeight: 2269,
+    imageWidth: 1395,
+    imageHeight: 1582,
   },
   {
     slug: "restorative-dentistry",
@@ -22,10 +22,10 @@ export const categories: ServiceCategory[] = [
     intro:
       "Life takes a toll on teeth. Whether you need a crown, a bridge, implants, dentures or a root canal, restorative dentistry brings back the health, function and look of your smile.",
     metaDescription: "Crowns, bridges, implants, dentures and root canals in Baltimore, MD. Restorative dentistry that brings back health, function and looks. Call 410-327-5488.",
-    image: "/images/office/firstvisit_photo1-1000.webp",
+    image: "/images/office/firstvisit_photo1-800.webp",
     imageAlt: "A Highlandtown Dental Group dentist treating a patient",
-    imageWidth: 1000,
-    imageHeight: 1288,
+    imageWidth: 835,
+    imageHeight: 1075,
   },
   {
     slug: "cosmetic-dentistry",
@@ -37,8 +37,8 @@ export const categories: ServiceCategory[] = [
     metaDescription: "Veneers and teeth whitening in Baltimore, MD. Cosmetic dentistry tailored to your goals and your face at Highlandtown Dental Group. Call 410-327-5488.",
     image: "/images/gallery/case-11-after.webp",
     imageAlt: "A real Highlandtown Dental Group patient's smile after cosmetic treatment",
-    imageWidth: 1350,
-    imageHeight: 735,
+    imageWidth: 1125,
+    imageHeight: 612,
   },
   {
     slug: "dental-technology",
@@ -50,8 +50,8 @@ export const categories: ServiceCategory[] = [
     metaDescription: "3D digital impressions, CBCT imaging, the iTero® scanner and paperless charting in Baltimore, MD. Faster, more accurate, more comfortable visits. 410-327-5488.",
     image: "/images/office/firstvisit_photo3.webp",
     imageAlt: "Two Highlandtown Dental Group team members beside the digital charting screen",
-    imageWidth: 1212,
-    imageHeight: 944,
+    imageWidth: 909,
+    imageHeight: 708,
   },
 ];
 
