@@ -20,8 +20,8 @@ export function Offer() {
             )}
           </div>
           <div className="flex flex-wrap gap-3 lg:col-span-4 lg:justify-end">
-            <Link href={links.book} className="inline-flex items-center gap-2 rounded-full bg-slate-800 px-6 py-3 text-[0.95rem] font-medium text-white hover:bg-slate-900">Claim this offer <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
-            <a href={practice.phoneHref} className="inline-flex items-center rounded-full border border-ink-900/50 px-6 py-3 text-[0.95rem] font-medium text-ink-900 hover:bg-warm">Call {practice.phone}</a>
+            <Link href={links.book} className="btn-primary">Claim this offer <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+            <a href={practice.phoneHref} className="btn-secondary">Call {practice.phone}</a>
           </div>
         </div>
       </div>

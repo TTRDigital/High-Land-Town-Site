@@ -18,7 +18,7 @@ export function PhotoBand({
           {eyebrow && <p className="eyebrow mb-3">{eyebrow}</p>}
           <h2 className="text-2xl uppercase tracking-[0.08em] sm:text-3xl">{title}</h2>
           {text && <p className="lead mt-3">{text}</p>}
-          <Link href={href} className="link-underline mt-6 text-white hover:text-sage-300">{cta} <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
+          <Link href={href} className="link-underline mt-6 text-white hover:text-lime-300">{cta} <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
         </div>
       </div>
     </section>

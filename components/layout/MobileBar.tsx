@@ -10,13 +10,13 @@ export function MobileBar() {
     <div className="fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 rounded-full bg-slate-900 p-1.5 shadow-lift lg:hidden" role="region" aria-label="Quick actions">
       <div className="grid grid-cols-3 items-center">
         <a href={practice.phoneHref} className={item}>
-          <Phone className="h-4 w-4 text-sage-300" aria-hidden="true" /> Call
+          <Phone className="h-4 w-4 text-lime-300" aria-hidden="true" /> Call
         </a>
-        <Link href={links.book} className="flex h-12 items-center justify-center gap-2 rounded-full bg-white text-[0.95rem] font-medium text-ink-900">
+        <Link href={links.book} className="flex h-12 items-center justify-center gap-2 rounded-full bg-lime-500 text-[0.95rem] font-medium text-slate-900">
           <CalendarDays className="h-4 w-4" aria-hidden="true" /> Book a visit
         </Link>
         <a href={links.directions} target="_blank" rel="noopener noreferrer" className={item}>
-          <Navigation className="h-4 w-4 text-sage-300" aria-hidden="true" /> Directions
+          <Navigation className="h-4 w-4 text-lime-300" aria-hidden="true" /> Directions
         </a>
       </div>
     </div>

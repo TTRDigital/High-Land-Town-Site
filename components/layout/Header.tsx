@@ -83,8 +83,8 @@ export function Header() {
                 ))}
               </ul>
               <div className="mt-6 grid gap-3">
-                <Link href={links.book} className="inline-flex items-center justify-center rounded-full bg-slate-800 px-5 py-3 font-medium text-white">Schedule Appointment</Link>
-                <a href={practice.phoneHref} className="inline-flex items-center justify-center gap-2 rounded-full border border-ink-900/60 px-5 py-3 font-medium text-ink-900">
+                <Link href={links.book} className="btn-primary">Schedule Appointment</Link>
+                <a href={practice.phoneHref} className="btn-secondary">
                   <Phone className="h-4 w-4" aria-hidden="true" /> Call {practice.phone}
                 </a>
               </div>

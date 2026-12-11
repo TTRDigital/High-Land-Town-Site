@@ -9,10 +9,13 @@
 |---|---|---|
 | Warm | `#E6E2DA` | main section surface (greige) |
 | Off-white | `#F7F5EF` | header, alternate sections, cards |
-| Slate 900 / 800 | `#27414F` / `#2F4C5C` | dark sections, footer, primary buttons, overlays (derived from the logo blue) |
-| Sage 300 | `#BCD3C1` | accent on dark (eyebrows, em text, icons) |
+| Slate 900 / 800 / 700 | `#1A3652` / `#21476B` / `#2B5A86` | dark sections (hero, cost band, insurance, footer, mobile bar), overlays, text links: the logo's blue (`#4A7BA9`) deepened |
+| Lime 500 / 600 | `#46B852` / `#3EA84A` | every primary button (dark-blue text on lime), check marks, bullets: the logo's green, unchanged |
+| Lime 300 / 700 | `#9BE39F` / `#27773A` | eyebrows and icons on dark; icons and small text on light |
 | Ink 900 / Grey 600 | `#2E2E2E` / `#5E5E57` | headings and body |
 | Grey 300 | `#C8C6BE` | hairline dividers |
+
+> **Brand revision (2026-12-11).** Kia: "dark blue and lime green, keep the greige background, change the CTAs and all to lime green, keep the blue on the logo, we can't do too much color." So the surfaces are unchanged, every dark section is now the logo's blue deepened, every primary button is lime with dark-blue text (contrast 4.7:1), and the logo itself is untouched. Color is limited to buttons, icons, eyebrows on dark and the dark bands.
 
 **Type:** **Urbanist** everywhere (300–600), self-hosted through next/font. Headings regular weight, modest sizes (H1 54/36 px, H2 36/28 px), 11 px tracked uppercase eyebrows. Radii 10 px; buttons are pills.
 

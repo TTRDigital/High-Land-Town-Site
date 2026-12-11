@@ -17,7 +17,7 @@ export function Steps() {
       <div className="container-x pt-16 text-center sm:pt-24">
         <h2 id="steps-title" className="text-[1.75rem] sm:text-[2.25rem]">Smile Reimagined at {practice.name}</h2>
         <p className="lead mx-auto mt-3 max-w-xl">Careful planning and genuine care, so your new smile looks natural and feels right.</p>
-        <Link href={links.book} className="mt-7 inline-flex items-center gap-2 rounded-md border border-ink-900/60 px-6 py-3 text-[0.95rem] font-medium text-ink-900 hover:bg-white/60">Schedule a Consultation <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+        <Link href={links.book} className="btn-primary mt-7">Schedule a Consultation <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
       </div>
       <div className="on-dark relative mt-12 sm:mt-16">
         <Image src="/images/office/faq_photo.webp" alt="" width={1395} height={1582} sizes="100vw" className="absolute inset-0 -z-10 h-full w-full object-cover object-[50%_30%]" />
@@ -27,7 +27,7 @@ export function Steps() {
             <li key={s.title} className={i === 1 ? "sm:mt-8" : i === 2 ? "sm:mt-16" : ""}>
               <h3 className="text-lg">{s.title}</h3>
               <p className="mt-2 text-[0.95rem] text-white/80">{s.text}</p>
-              {i === 0 && <Link href={links.book} className="link-underline mt-4 text-white hover:text-sage-300">Book online</Link>}
+              {i === 0 && <Link href={links.book} className="link-underline mt-4 text-white hover:text-lime-300">Book online</Link>}
             </li>
           ))}
         </ol>

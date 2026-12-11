@@ -35,14 +35,14 @@ export function Hero() {
           </p>
           <h1 id="hero-title" className="mt-5 text-[2.25rem] leading-[1.08] sm:text-5xl lg:text-[3.4rem]">
             The Art of{" "}<br />
-            Beautiful, Healthy Smiles<span className="text-sage-300">.</span>
+            Beautiful, Healthy Smiles<span className="text-lime-300">.</span>
           </h1>
           <p className="lead mt-5 max-w-md">
             Checkups, Invisalign®, implants and same-day emergency care for the whole family, in a modern, comfortable office on Eastern Avenue in Highlandtown.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Link href={links.book} className="inline-flex items-center justify-center rounded-full border border-white/70 px-6 py-3 text-[0.95rem] font-medium text-white hover:bg-white/10">Schedule Appointment</Link>
-            <a href={practice.phoneHref} className="hidden items-center justify-center rounded-full bg-white px-6 py-3 text-[0.95rem] font-medium text-ink-900 hover:bg-offwhite sm:inline-flex">Call {practice.phone}</a>
+            <Link href={links.book} className="btn-primary">Schedule Appointment</Link>
+            <a href={practice.phoneHref} className="btn-secondary-dark hidden sm:inline-flex">Call {practice.phone}</a>
           </div>
         </div>
       </div>

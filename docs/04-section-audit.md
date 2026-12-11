@@ -49,7 +49,7 @@ Verification: contact sheets of all 44 regenerated files (portraits, office, gal
 | 3 | "A new standard" band | New copy | Dentist treating (HD), positioned so the face is in frame | Stock row-house banner removed; crop fixed (was cutting the eyes) |
 | 4 | Services grid | Service names/taglines from the service data | None (typographic cards, numbered, category eyebrow) | Six stock service photos removed |
 | 5 | Before & after | 14 real cases, no treatment labels (none on the live site) | HD pairs in the compare slider + thumbnails | Thumbnails are `aria-pressed` buttons with labels; images now 1350 px |
-| 6 | Dr. Barekatain | Bio from the live site | HD portrait + three HD associate thumbnails | — |
+| 6 | Dr. Barekatain | Bio from the live site | Portrait shown at most 400 CSS px wide (the only public original is 476 px; the directory copies online are smaller, 202 px) + three associate thumbnails | **Placeholder: a high-resolution portrait is needed from the practice.** Searched the practice site, rankmydentist, WebMD/Vitals, Experience.com; Zocdoc and AEDIT refuse automated access; social profiles not scraped |
 | 7 | New-patient offer | $99 exam + X-rays, expired 8/31/2024 on the live site | — | Shown with a single "Placeholder:" label (was doubled "Placeholder: Placeholder:") |
 | 8 | Reviews rail | 10 real quotes from the live site | Google G mark | — |
 | 9 | Insurance band | 16 PPO plans listed on the live site, 12 logos available | Logos at 32 px (2–3x source) | — |
@@ -59,20 +59,27 @@ Verification: contact sheets of all 44 regenerated files (portraits, office, gal
 
 ## 4. Service pages (18, `components/ServiceTemplate.tsx`)
 
-| Section | Content source | Findings → fix |
+> **Revised 2026-12-11.** Kia: "Service pages are super basic and not much content." Each page now carries 900–1,200 words in eleven sections, matching the depth of the Valencia implants page (overview paragraphs, types accordion, candidacy checklist with before/after lists, process, why-us, CTA band, six FAQs). Long-form copy lives in `lib/data/details/*.ts`, keyed by slug, so it can move to Sanity one document per service.
+
+| Section | Content source | Notes |
 |---|---|---|
-| Hero band | Name, tagline from service data; breadcrumb | Previously a stock "smiles" banner behind every service → now a plain warm band; primary button solid slate, secondary outline |
-| Intro + "When would I need…" | Rewritten from each live service page | OK |
-| Aside photo | Category's real photo (Restorative = dentist treating; General = smiling team; Technology = charting screen; Cosmetic = Case 11 after) | Per-service stock photos removed; crop anchored at 20 % so faces stay in frame. Invisalign (no category) has no photo |
-| Benefits box | 4 benefits per service, from live copy | OK |
-| Steps | 3–4 steps per service | OK |
-| FAQ | 3 Q&As per service (FAQPage schema) | OK |
+| Hero band | Name, tagline from service data; breadcrumb | Lime primary button, outline secondary |
+| Intro, "What is …?" (3 paragraphs), "When would I need …?" | `details.overview` + service data | General dental education; the only practice facts used are the ones on the live site (address, hours, phone, team make-up, kids 8+, English/Spanish, CBCT, 3D impressions, iTero, paperless, PPO plans, CareCredit) |
+| Sticky aside | Category photo, 4 "why patients choose us" benefits, phone / hours / languages | Photo crop anchored at 20 % so faces stay in frame |
+| Options / types (5–6 cards) | `details.options` | For technology pages the heading is "In practice" and lists uses |
+| Candidacy checklist + Before / After accordions | `details.candidates`, `before`, `after` | Ends with "the only way to know for certain is an exam" |
+| Steps (3–4) | Service data | OK |
+| Cost and insurance (dark-blue band) | `details.cost` | No figures, no coverage promises; links to Financial options and Special offers |
+| FAQ (6, FAQPage schema) | `details.faqs` | Replaces the earlier 3 |
 | Patient review | Only where the live service page carries one (7 services) | OK |
-| Related services | Same-category links | OK |
-| Final CTA | "Ready to talk about …?" | Lower-casing produced "tmj treatment", "cbct imaging", "itero® digital scanner", "3d digital impressions" → acronyms and brands now keep their case |
-| Meta | `metaTitle` / `metaDescription` per service | Titles ≤ 66 chars, descriptions ≤ 160 ("Dental Cleanings & Exams" title renamed to match the H1 "Preventive Dentistry") |
+| Related services, Final CTA | Service data | Acronyms and brands keep their case ("Ready to talk about CBCT imaging?") |
+| Meta | `metaTitle` / `metaDescription` per service | Titles ≤ 66 chars, descriptions ≤ 160 |
+
+Fabrication check on the new copy: no prices, no percentages, no awards, no credentials, no patient stories, no treatment-time or result guarantees, no brand names other than Invisalign, iTero and CareCredit; every sentence was reviewed against that list before the commit.
 
 ## 5. Service hubs (`/services/`, 4 category pages)
+
+> **Revised 2026-12-11.** Each hub now adds a four-card "Why patients choose us for … care" grid (facts from the live site only) and a "questions we hear most" accordion built from the first FAQ of every treatment in the category, each pointing to that treatment's page, before the final CTA.
 
 - `/services/`: 4 category blocks with the category photo, tagline, hairline list of services; standalone Invisalign block (no image, stock removed). Title 60 chars.
 - Category pages: real category photo + alt describing it; services as cards with Plus icon; descriptions were the 165–212-char intros → dedicated `metaDescription` per category (≤ 160). Title for General & Family is 70 chars (the name itself is long); the rest ≤ 66.

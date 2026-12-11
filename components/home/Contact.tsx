@@ -54,8 +54,8 @@ export function ContactSection({ showForm = true, tone = "warm" }: { showForm?: 
               <Row Icon={Clock}><HoursTable /></Row>
             </ul>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href={links.directions} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-ink-900/50 px-5 py-2.5 text-[0.95rem] font-medium text-ink-900 hover:bg-white/60"><Navigation className="h-4 w-4" aria-hidden="true" /> Get directions</a>
-              <Link href={links.book} className="inline-flex items-center gap-2 rounded-full bg-slate-800 px-5 py-2.5 text-[0.95rem] font-medium text-white hover:bg-slate-900">Book an appointment <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+              <a href={links.directions} target="_blank" rel="noopener noreferrer" className="btn-secondary"><Navigation className="h-4 w-4" aria-hidden="true" /> Get directions</a>
+              <Link href={links.book} className="btn-primary">Book an appointment <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
             </div>
             <p className="mt-8 text-sm text-grey-600">Easy to reach from {practice.serviceAreas.join(", ")} and across Baltimore.</p>
           </div>

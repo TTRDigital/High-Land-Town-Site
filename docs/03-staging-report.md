@@ -2,6 +2,12 @@
 
 **Status:** live on staging at **https://high-land-town-site.vercel.app** (Vercel project `high-land-town-site`, team ttr15, production branch `claude/epic-keller-73kcju`). Re-verified 2026-12-09 after the imagery revision (commit d723784 deployed): all 39 inventoried URLs answer 200 (the two legacy URLs 308-redirect), `X-Robots-Tag: noindex, nofollow, noarchive` and the matching meta tag on every page, no console errors or failed requests on five pages at 1440 / 768 / 390, all stock image paths 404, HD files served (desktop hero 2400 px, phone hero 1000 px). Lighthouse mobile on the live URL: 99 / 100 / 100 / 66 (SEO 66 is the intended noindex), LCP 2.1 s, CLS 0, 581 KiB. Screenshots: `docs/screenshots/live-staging-*.png`; report: `docs/lighthouse/live-staging-home-mobile.json`.
 
+## Brand and content revision (2026-12-11)
+Kia's feedback: the site should use the logo's colors (dark blue and lime green) while keeping the greige backgrounds, with the CTAs in lime and the logo untouched; service pages were "super basic"; Dr. Barekatain's portrait was blurry and a better one should be found online.
+- **Color:** surfaces unchanged; dark sections are now the logo blue deepened (`#1A3652`), every primary button is lime (`#46B852`) with dark-blue text, accents on dark are a light lime. Nothing else gained color. Logo files unchanged.
+- **Service pages:** every one of the 18 treatment pages grew from ~250 to 900–1,200 words across eleven sections (overview, options, candidacy, before/after, steps, cost and insurance, six FAQs, review, related). Content is general dental education plus facts already on the live site; nothing invented. The four hub pages gained a why-us grid and a hub FAQ.
+- **Portrait:** no larger public photo exists. The practice site serves a 476 px original; the only directory copies found are 202 px; Zocdoc and AEDIT block automated access and social profiles were not scraped. The portrait is now shown no larger than 400 CSS px so it stays crisp, and a high-resolution original is on the list of things needed from the practice.
+
 ## Imagery revision (2026-12-09, later)
 All vendor stock photos (8 banners, 6 service photos, 1 Invisalign graphic) were removed. Every remaining image is the practice's own and was upscaled with Real-ESRGAN (general-x4v3 model, delivered at 2x–3x, blended with Lanczos on faces) before use; photos were re-matched to the copy beside them. A section-by-section audit of every page, with the fixes it produced (duplicated title suffix, long descriptions, heading order, alt text, crops), is in `docs/04-section-audit.md`.
 
@@ -46,7 +52,7 @@ See README "Placeholders to replace at signing". Short version: `lib/site.ts` (B
 ## What we need from the practice to go live
 1. **Booking:** GoHighLevel booking link (or their Weave/NexHealth scheduler) and the GHL form embed.
 2. **Offers:** current new-patient, whitening and Invisalign offers with expiry dates (all published ones expired 8/31/2024).
-3. **Team:** Dr. Shanar Nasserifar's bio; confirm titles and credentials for all four providers; any hygienists to feature.
+3. **Team:** a high-resolution portrait of Dr. Barekatain (the only public one is 476 px and looks soft on retina screens) and ideally of all four providers; Dr. Shanar Nasserifar's bio; confirm titles and credentials for all four providers; any hygienists to feature.
 4. **Gallery:** treatment type per before/after case (14 cases) and consent confirmation.
 5. **Patient forms:** real English and Spanish intake form links or PDFs.
 6. **Reviews:** Google Business Profile access (or place ID) for a live reviews embed; confirm the 4.8 / 822 figure.

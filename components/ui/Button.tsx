@@ -7,7 +7,7 @@ type Size = "sm" | "md" | "lg";
 const base =
   "inline-flex items-center justify-center gap-2 rounded-full font-medium transition-[background-color,color,border-color,transform] duration-200 active:translate-y-px whitespace-nowrap";
 const variants: Record<Variant, string> = {
-  primary: "bg-slate-800 text-white hover:bg-slate-900",
+  primary: "bg-lime-500 text-slate-900 hover:bg-lime-600",
   secondary: "bg-ink-900 text-white hover:bg-black",
   outline: "border border-ink-900/60 text-ink-900 hover:border-ink-900 hover:bg-white/60",
   "outline-light": "border border-white/60 text-white hover:border-white hover:bg-white/10",

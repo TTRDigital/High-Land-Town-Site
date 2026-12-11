@@ -75,3 +75,25 @@ export type Insurer = { name: string; logo?: string };
 export type Offer = { title: string; detail: string; terms: string; placeholder: boolean; sourceImage: string };
 
 export type Post = { slug: string; title: string; metaTitle: string; date: string; excerpt: string; body: string[] };
+
+/** Long-form content for a service page, keyed by service slug in lib/data/details. */
+export type ServiceDetail = {
+  /** Heading for the overview block; defaults to "What is {service}?" */
+  overviewTitle?: string;
+  /** 2–3 plain-language paragraphs explaining the treatment */
+  overview: string[];
+  /** Heading for the options block, e.g. "Types of dental implants" */
+  optionsTitle: string;
+  /** 4–8 options, types or benefits, each with a short explanation */
+  options: { title: string; text: string }[];
+  /** "You may be a good candidate if…" checklist, 4–6 items */
+  candidates: string[];
+  /** Before your appointment, 3–4 items */
+  before: string[];
+  /** After your appointment / aftercare, 3–5 items */
+  after: string[];
+  /** One paragraph on cost and insurance: no figures, no promises */
+  cost: string;
+  /** 6 questions and answers; replaces the short list in services.ts */
+  faqs: Faq[];
+};

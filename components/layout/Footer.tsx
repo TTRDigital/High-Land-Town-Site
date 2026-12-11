@@ -16,12 +16,12 @@ export function Footer() {
         {/* Book band */}
         <div className="flex flex-col gap-6 border-b border-white/15 py-12 lg:flex-row lg:items-center lg:justify-between lg:py-14">
           <div>
-            <p className="eyebrow mb-3 flex items-center gap-3"><span className="h-px w-8 bg-sage-300" aria-hidden="true" />New patients welcome</p>
+            <p className="eyebrow mb-3 flex items-center gap-3"><span className="h-px w-8 bg-lime-300" aria-hidden="true" />New patients welcome</p>
             <h2 className="text-2xl sm:text-3xl">Book your visit at <em>{practice.name}.</em></h2>
           </div>
           <div className="flex flex-wrap gap-3">
-            <Link href={links.book} className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-medium text-ink-900 hover:bg-offwhite">Book online <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
-            <a href={practice.phoneHref} className="inline-flex items-center gap-2 rounded-full border border-white/50 px-6 py-3 font-medium text-white hover:bg-white/10"><Phone className="h-4 w-4" aria-hidden="true" /> {practice.phone}</a>
+            <Link href={links.book} className="btn-primary">Book online <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+            <a href={practice.phoneHref} className="btn-secondary-dark"><Phone className="h-4 w-4" aria-hidden="true" /> {practice.phone}</a>
           </div>
         </div>
 
@@ -81,9 +81,9 @@ export function Footer() {
           <div className="lg:col-span-3">
             <h2 className={head}>Hours &amp; location</h2>
             <ul className="space-y-3 text-[0.95rem] text-white/80">
-              <li className="flex gap-2.5"><MapPin className="mt-1 h-4 w-4 shrink-0 text-sage-300" aria-hidden="true" /><a href={links.directions} target="_blank" rel="noopener noreferrer" className="hover:text-white">{practice.address.street}<br />{practice.address.city}, {practice.address.regionShort} {practice.address.postalCode}</a></li>
-              <li className="flex gap-2.5"><Phone className="mt-1 h-4 w-4 shrink-0 text-sage-300" aria-hidden="true" /><a href={practice.phoneHref} className="hover:text-white">{practice.phone}</a></li>
-              <li className="flex gap-2.5"><Clock className="mt-1 h-4 w-4 shrink-0 text-sage-300" aria-hidden="true" /><span className="whitespace-nowrap">Mon – Thu: 9am – 6pm<br />Fri: 9am – 5pm<br />Sat – Sun: Closed</span></li>
+              <li className="flex gap-2.5"><MapPin className="mt-1 h-4 w-4 shrink-0 text-lime-300" aria-hidden="true" /><a href={links.directions} target="_blank" rel="noopener noreferrer" className="hover:text-white">{practice.address.street}<br />{practice.address.city}, {practice.address.regionShort} {practice.address.postalCode}</a></li>
+              <li className="flex gap-2.5"><Phone className="mt-1 h-4 w-4 shrink-0 text-lime-300" aria-hidden="true" /><a href={practice.phoneHref} className="hover:text-white">{practice.phone}</a></li>
+              <li className="flex gap-2.5"><Clock className="mt-1 h-4 w-4 shrink-0 text-lime-300" aria-hidden="true" /><span className="whitespace-nowrap">Mon – Thu: 9am – 6pm<br />Fri: 9am – 5pm<br />Sat – Sun: Closed</span></li>
             </ul>
           </div>
         </div>

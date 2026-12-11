@@ -28,23 +28,25 @@
   --color-ink-500: #5e5e57;
   --color-line: #d6d3cc;
 
-  /* Brand: a deep harbor slate (from the logo's blue) and the logo's green, both kept muted */
-  --color-slate-900: #27414f;
-  --color-slate-800: #2f4c5c;
-  --color-slate-700: #3a5a6b;
-  --color-slate-600: #4a6f82;
-  --color-slate-100: #e2e8ea;
-  --color-sage-300: #bcd3c1;
-  --color-sage-500: #6f9a7c;
-  --color-sage-700: #3f6b4e;
-  --color-leaf-600: #3f6b4e;
+  /* Brand, taken from the logo: its blue deepened to a dark navy for dark sections and text links,
+     its lime green (#46b852) for every call to action and accent. Surfaces stay warm and neutral. */
+  --color-slate-900: #1a3652;
+  --color-slate-800: #21476b;
+  --color-slate-700: #2b5a86;
+  --color-slate-600: #4a7ba9;
+  --color-slate-100: #e1e9f1;
+  --color-lime-300: #9be39f;
+  --color-lime-500: #46b852;
+  --color-lime-600: #3ea84a;
+  --color-lime-700: #27773a;
+  --color-leaf-600: #27773a;
   --color-star: #f5b300;
   --color-danger: #a8321f;
 
   /* Back-compat aliases used across pages */
-  --color-navy-900: #27414f;
-  --color-harbor-700: #3a5a6b;
-  --color-harbor-500: #4a6f82;
+  --color-navy-900: #1a3652;
+  --color-harbor-700: #2b5a86;
+  --color-harbor-500: #4a7ba9;
   --color-mist: #f7f5ef;
 
   --radius-sm: 4px;
@@ -96,9 +98,14 @@ html {
 /* Dark sections */
 .on-dark { @apply text-white; }
 .on-dark h1, .on-dark h2, .on-dark h3, .on-dark h4 { color: #fff; }
-.on-dark .eyebrow { color: var(--color-sage-300); }
+.on-dark .eyebrow { color: var(--color-lime-300); }
 .on-dark .lead { color: rgb(255 255 255 / 0.78); }
-.on-dark h1 em, .on-dark h2 em { color: var(--color-sage-300); font-style: normal; }
+.on-dark h1 em, .on-dark h2 em { color: var(--color-lime-300); font-style: normal; }
+
+/* Buttons: one lime primary everywhere, quiet outlines for the secondary action */
+@utility btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-lime-500 px-6 py-3 text-[0.95rem] font-medium text-slate-900 transition-colors hover:bg-lime-600; }
+@utility btn-secondary { @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink-900/50 px-6 py-3 text-[0.95rem] font-medium text-ink-900 transition-colors hover:bg-white/60; }
+@utility btn-secondary-dark { @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/50 px-6 py-3 text-[0.95rem] font-medium text-white transition-colors hover:bg-white/10; }
 
 /* Underlined text link with arrow, as in the reference builds */
 .link-underline {
@@ -118,7 +125,7 @@ html {
   outline-offset: 3px;
   border-radius: 4px;
 }
-.on-dark :focus-visible { outline-color: var(--color-sage-300); }
+.on-dark :focus-visible { outline-color: var(--color-lime-300); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
