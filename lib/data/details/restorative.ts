@@ -1,0 +1,223 @@
+import type { ServiceDetail } from "../types";
+
+export const details: Record<string, ServiceDetail> = {
+  "dental-crowns": {
+    overview: [
+      "A dental crown is a cap, shaped like a natural tooth, that fits over the whole visible part of a tooth above the gumline. It is cemented or bonded in place and becomes the new outer surface of the tooth, taking the force of chewing so the weakened structure underneath does not have to. Crowns are among the most common restorations in general dentistry because they can save a tooth that would otherwise keep breaking down.",
+      "Crowns can be made from several materials. Full-metal crowns made of gold or other alloys are extremely durable and need little tooth reduction. Porcelain-fused-to-metal crowns pair a metal core with a tooth-colored outer layer. All-ceramic crowns such as zirconia and lithium disilicate contain no metal and look most natural. The right choice depends on where the tooth sits, how hard you bite and how visible it is when you smile.",
+      "At Highlandtown Dental Group, a crown usually takes two visits. At the first, the tooth is reshaped and scanned with the iTero scanner, so there is no tray of impression material to hold in your mouth, and a temporary crown is placed. A dental laboratory makes the final crown from the scan, and at the second visit we check the fit, bite and color before bonding it permanently.",
+    ],
+    optionsTitle: "Types of dental crowns",
+    options: [
+      { title: "Full-metal crowns", text: "Made from gold or other alloys, these are the longest-wearing option and kind to opposing teeth. Usually chosen for molars hidden from view." },
+      { title: "Porcelain-fused-to-metal crowns", text: "A metal core gives strength while a porcelain outer layer provides a tooth-colored finish. A thin dark line can show at the gumline over time." },
+      { title: "Zirconia crowns", text: "A very strong ceramic with no metal, suited to back teeth and to patients who grind. Layered zirconia also blends well in the front." },
+      { title: "Lithium disilicate crowns", text: "A glass ceramic prized for its translucency, often chosen for front teeth and premolars where appearance matters most." },
+      { title: "Onlays and partial crowns", text: "When only part of a tooth is damaged, a smaller restoration covers the weak area while leaving healthy enamel untouched." },
+    ],
+    candidates: [
+      "A tooth has cracked or has a large filling that keeps breaking",
+      "A cavity is too large to repair with a filling alone",
+      "You have had root canal therapy on a back tooth",
+      "A tooth is badly worn from grinding or acid erosion",
+      "You are replacing a missing tooth with an implant or a bridge",
+    ],
+    before: [
+      "Let us know about any medications, allergies or conditions such as heart valve problems or joint replacements",
+      "Eat beforehand; your mouth will be numb for a few hours after the appointment",
+      "Think about the shade and shape you want if the crown will show when you smile",
+      "Ask about material choices and the number of visits so you know what to expect",
+    ],
+    after: [
+      "Avoid sticky or hard foods on the temporary crown, and if it comes loose, call us at 410-327-5488",
+      "Some sensitivity to hot and cold is normal for a few weeks after the final crown is placed",
+      "If your bite feels high or uneven once the numbness wears off, let us know so we can adjust it",
+      "Brush twice a day and floss around the crown; the tooth underneath can still decay at the gumline",
+    ],
+    cost: "The cost of a crown depends mainly on the material, whether the tooth needs a filling or post built up first, and whether a root canal is involved. Many PPO dental plans treat crowns as a major restorative service, and the share they pay varies by plan. We verify your benefits before treatment, put your estimate in writing, and offer CareCredit financing for the balance.",
+    faqs: [
+      { q: "How long does it take to get a crown?", a: "Most crowns take two visits about two weeks apart. The first prepares the tooth and takes a digital scan, and the second fits the final crown made by the laboratory. You wear a temporary crown in between." },
+      { q: "Does getting a crown hurt?", a: "The tooth is numbed with local anesthetic before any reshaping, so you should feel vibration and pressure but not pain. The gum may be tender for a day or two, and mild temperature sensitivity is common for a few weeks." },
+      { q: "Which crown material is best?", a: "There is no single best material. Metal and zirconia are strongest for molars under heavy bite forces, while lithium disilicate and layered ceramics look most natural in front. We recommend based on the tooth, your bite and visibility." },
+      { q: "Can a crowned tooth still get a cavity?", a: "Yes. The crown itself cannot decay, but the natural tooth beneath it can, especially at the edge where the crown meets the gumline. Daily brushing and flossing and regular checkups are the best protection." },
+      { q: "What is the difference between a crown and a filling?", a: "A filling repairs a small to moderate area of damage inside the tooth. A crown covers the entire tooth above the gum and is used when too little healthy structure remains for a filling to hold up under chewing." },
+      { q: "Can I whiten my teeth if I have a crown?", a: "Whitening gels work on natural enamel but not on crowns, so the crown keeps the shade it was made in. If you plan to whiten, do it first, then have the crown matched to your brighter smile." },
+    ],
+  },
+
+  "porcelain-dental-crowns": {
+    overview: [
+      "A porcelain dental crown is a cap made entirely of ceramic, with no metal inside. Dentists use the word porcelain loosely to cover several modern materials, including lithium disilicate, a glass ceramic known for its translucency, and zirconia, a dense ceramic known for its strength. What they share is the ability to transmit light much as natural enamel does, which is why an all-ceramic crown is often hard to tell from the tooth beside it.",
+      "Porcelain crowns are the usual choice when appearance matters: front teeth, premolars that show when you smile, and patients who want to avoid the dark line that can appear at the gumline of a porcelain-fused-to-metal crown. Because the material contains no metal, it does not conduct hot and cold as readily and suits people with metal sensitivities. Modern ceramics are also strong enough for many back teeth.",
+      "At Highlandtown Dental Group, we match a porcelain crown to your natural teeth using shade guides and a 3D digital impression captured with the iTero scanner. The scan records the prepared tooth and your bite in fine detail, which helps the laboratory shape a crown that fits closely at the gumline. If you are thinking about whitening, we encourage you to finish it first so the crown matches your final shade.",
+    ],
+    optionsTitle: "Types of porcelain crowns",
+    options: [
+      { title: "Lithium disilicate", text: "A glass ceramic with natural translucency, bonded directly to the tooth. A favorite for front teeth and premolars where a lifelike finish matters most." },
+      { title: "Monolithic zirconia", text: "Milled from a single block of zirconia, these crowns are very strong and resist chipping, a good all-ceramic option for molars and for patients who grind." },
+      { title: "Layered zirconia", text: "A zirconia core topped with a more translucent ceramic layer, combining strength underneath with a more natural look on the surface." },
+      { title: "Feldspathic porcelain", text: "The traditional, hand-layered porcelain that produces the most natural optical effects. Used mostly for front teeth where bite forces are lower." },
+      { title: "Porcelain onlays", text: "When damage is limited to part of a tooth, a bonded ceramic onlay can restore it while preserving more natural enamel than a full crown." },
+    ],
+    candidates: [
+      "You need a crown on a tooth that shows when you talk or smile",
+      "You want to avoid metal in your mouth or have a known metal sensitivity",
+      "A front tooth is chipped, worn or discolored beyond what bonding or a veneer can correct",
+      "An older porcelain-fused-to-metal crown shows a dark line and you would like to replace it",
+      "Your gums are healthy and the tooth has enough sound structure left to support a crown",
+    ],
+    before: [
+      "Finish any whitening you have planned so the crown can be matched to your final shade",
+      "Bring photographs of your smile if you want to recreate how a tooth used to look",
+      "Tell us if you grind or clench your teeth; it affects which ceramic we recommend",
+      "Have a meal before your visit, since the tooth will be numb for a few hours afterward",
+    ],
+    after: [
+      "Chew carefully on the temporary crown and avoid chewy or sticky foods until the final crown is placed",
+      "Mild sensitivity near the gumline is common for a few weeks and usually settles on its own",
+      "Clean the crown like a natural tooth, brushing twice daily and flossing along the gum edge",
+      "Avoid biting fingernails, pens or ice; ceramics are strong but can chip under sharp, hard pressure",
+    ],
+    cost: "A porcelain crown generally costs more than a metal crown because of the material and laboratory artistry involved, and the price varies with the type of ceramic and the complexity of the tooth. Many PPO dental plans contribute toward a crown, although some pay the same amount regardless of material. We verify your benefits beforehand, provide a written estimate, and offer CareCredit financing.",
+    faqs: [
+      { q: "How are porcelain crowns different from regular crowns?", a: "A regular crown may contain metal, either as a full-metal cap or as a core under a porcelain layer. A porcelain crown is all ceramic, so it transmits light like enamel, has no metal edge at the gumline and conducts less temperature." },
+      { q: "Will a porcelain crown match my other teeth?", a: "That is the goal. We select the shade with you in natural light, record it alongside a digital scan, and the laboratory layers the ceramic to copy the translucency of neighboring teeth. If the match is off at the fitting, it goes back for adjustment." },
+      { q: "How long do porcelain crowns last?", a: "With good home care and regular checkups, an all-ceramic crown commonly lasts well over a decade. Habits such as grinding, chewing ice or using teeth as tools shorten the life of any crown, ceramic or metal." },
+      { q: "Can porcelain crowns chip or break?", a: "They can, though modern ceramics are much tougher than older porcelain, and zirconia in particular resists fracture well. A small chip can sometimes be polished or repaired in place; a larger break usually means a new crown." },
+      { q: "Are porcelain crowns safe for people with metal allergies?", a: "Yes. All-ceramic crowns contain no nickel or other metals, which makes them a comfortable choice for people who react to metal jewelry or have had irritation around metal dental work in the past." },
+      { q: "Will the crown stain over time?", a: "Glazed ceramic is smoother than enamel and resists coffee, tea and tobacco stains better than natural teeth. The ceramic does not whiten, however, so the shade you choose at the start is the shade the crown keeps." },
+    ],
+  },
+
+  "dental-bridges": {
+    overview: [
+      "A dental bridge is a fixed restoration that fills the space left by one or more missing teeth. It is made of artificial teeth, called pontics, joined to crowns or wings that attach to the natural teeth on either side of the gap. Once cemented in place, a bridge is not removed at night, so it feels much like your own teeth and is cared for in a similar way.",
+      "Replacing a lost tooth matters for more than appearance. When a gap is left open, the teeth beside it tend to tilt into the space and the opposing tooth can drift to meet it. Over time these changes alter your bite, trap food and make cleaning harder. A bridge holds the neighboring teeth in position and restores the chewing surface so pressure is spread evenly across the arch.",
+      "At Highlandtown Dental Group, bridge planning begins with an exam and imaging to confirm that the anchor teeth and the bone around them are healthy enough to carry the extra load. We take a 3D digital impression with the iTero scanner rather than a tray of putty, and you leave the first visit with a temporary bridge. The laboratory-made bridge is fitted and bonded a few weeks later.",
+    ],
+    optionsTitle: "Types of dental bridges",
+    options: [
+      { title: "Traditional bridge", text: "The most common design. Crowns on the teeth on both sides of the gap support one or more artificial teeth in between. It works well when the neighboring teeth are strong." },
+      { title: "Cantilever bridge", text: "Anchored to a tooth on one side only, this design is used where there is no tooth on the other side of the gap, usually in areas of lighter bite force." },
+      { title: "Maryland bridge", text: "A resin-bonded bridge with thin metal or ceramic wings glued to the back of neighboring teeth, so they need little or no reshaping. Best suited to front teeth." },
+      { title: "Implant-supported bridge", text: "Dental implants, rather than natural teeth, carry the bridge. This spares the neighboring teeth and keeps the jawbone stimulated under the missing teeth." },
+      { title: "All-ceramic bridge", text: "Made of zirconia or a similar ceramic with no metal, these bridges offer the most natural look and suit visible areas and metal-sensitive patients." },
+    ],
+    candidates: [
+      "You are missing one to three teeth in a row",
+      "The teeth on either side of the gap are healthy, or already need crowns",
+      "You prefer a fixed replacement over a removable partial denture",
+      "You are not able or not ready to have implant surgery",
+      "You are committed to flossing under the bridge every day",
+    ],
+    before: [
+      "Share your medical history and medications, including blood thinners, before the preparation visit",
+      "Eat a normal meal beforehand, as your mouth will be numb for a few hours",
+      "Ask how many visits are planned and what the temporary bridge will feel like",
+      "Discuss the material options with us if the bridge will show when you smile",
+    ],
+    after: [
+      "Be gentle with the temporary bridge and avoid chewing gum or hard foods on that side",
+      "Expect mild sensitivity in the anchor teeth for a couple of weeks after the final bridge is placed",
+      "Use floss threaders, a water flosser or interdental brushes daily to clean beneath the artificial teeth",
+      "Tell us if the bite feels uneven or the bridge feels loose at any point",
+    ],
+    cost: "The cost of a bridge depends on how many teeth it replaces, the material it is made from, and whether it rests on natural teeth or on implants. Many PPO dental plans contribute toward bridges as a major restorative service, with the amount varying by plan and sometimes subject to waiting periods. We check your benefits in advance, give you a written estimate, and offer CareCredit financing.",
+    faqs: [
+      { q: "How long does it take to get a bridge?", a: "Usually two visits spaced a few weeks apart. At the first, the anchor teeth are prepared and scanned and a temporary bridge is placed. At the second, the laboratory-made bridge is checked for fit and bite and bonded permanently." },
+      { q: "How long will a dental bridge last?", a: "With daily cleaning under the bridge and regular checkups, bridges commonly last many years. The weak points are the anchor teeth, which can decay at the crown margins if plaque is left there, so home care determines its life." },
+      { q: "Does a bridge feel like real teeth?", a: "A bridge is fixed in place, so it does not move when you eat or speak, and most people adjust within a few days. The artificial teeth are shaped to match your bite and shaded to match your natural teeth." },
+      { q: "Should I get a bridge or an implant?", a: "An implant stands alone, preserves the bone beneath it and leaves neighboring teeth untouched, but involves surgery and healing time. A bridge is finished sooner and avoids surgery but relies on the adjacent teeth. We will help you weigh the two." },
+      { q: "Do I have to floss differently with a bridge?", a: "Yes. Regular floss cannot pass between the joined teeth, so you thread it under the artificial tooth with a floss threader or use a water flosser or small interdental brush. We show you the technique at your fitting visit." },
+      { q: "Can a bridge be repaired if it breaks?", a: "Small chips in the porcelain can sometimes be smoothed or patched in the mouth. If the framework cracks, an anchor tooth decays or the bridge comes loose, it generally needs to be remade, so report any looseness early." },
+    ],
+  },
+
+  dentures: {
+    overview: [
+      "Dentures are removable appliances that replace missing teeth and the gum tissue around them. A complete denture replaces every tooth in the upper or lower jaw and rests on the gums and the roof of the mouth, while a partial denture fills gaps between remaining natural teeth and is held by clasps or precision attachments. Both are made to your mouth from impressions and adjusted for comfort over a series of fittings.",
+      "Modern dentures look far more natural than the dentures of a generation ago. The teeth come in a range of shades, shapes and sizes, the pink base is tinted to match gum tissue, and the arrangement is planned to support your lips and cheeks so your face keeps its natural contour. Beyond appearance, dentures restore the ability to chew a varied diet and speak clearly.",
+      "At Highlandtown Dental Group, denture treatment starts with an exam of your gums, any remaining teeth and the shape of your jaw ridges, often with imaging to check the underlying bone. We then take impressions, record how your jaws meet, try in a wax version so you can approve the appearance, and deliver the finished denture with a follow-up visit to relieve sore spots. Implants can be planned if you want more stability.",
+    ],
+    optionsTitle: "Types of dentures",
+    options: [
+      { title: "Complete dentures", text: "Replace all the teeth in one or both jaws. An upper denture is held by suction against the palate, while a lower denture rests on the ridge and is steadied by the tongue and cheeks." },
+      { title: "Partial dentures", text: "Replace some teeth while your remaining natural teeth stay in place. A metal or flexible framework with clasps holds the partial securely and keeps the other teeth from shifting." },
+      { title: "Immediate dentures", text: "Made before any remaining teeth are removed and placed as soon as the teeth are extracted, so you are not without teeth while the gums heal. They usually need relining later." },
+      { title: "Implant-retained overdentures", text: "A removable denture that snaps onto two or more dental implants. It stays in place without adhesive, comes out for cleaning, and is a common upgrade for a loose lower denture." },
+      { title: "Relines and repairs", text: "Over time the gums and bone beneath a denture change shape. A reline refits the base to your current ridge, and cracked bases or chipped teeth can often be repaired rather than replaced." },
+    ],
+    candidates: [
+      "You are missing most or all of the teeth in one or both jaws",
+      "You have several missing teeth and the remaining ones cannot support a bridge",
+      "You prefer a removable option or want to avoid implant surgery for now",
+      "Your current denture is loose, worn or many years old",
+      "You have teeth that cannot be saved and want a plan in place before they are removed",
+    ],
+    before: [
+      "Bring your current denture, if you have one, so we can see how it fits and what you would like to change",
+      "Bring a photograph of your natural smile from earlier years if you want the denture to resemble it",
+      "Let us know about any medications that cause dry mouth; it can affect how a denture sits and feels",
+      "Think about the tooth shade and shape you prefer; the wax try-in is the time to speak up",
+    ],
+    after: [
+      "Expect sore spots, extra saliva and some awkwardness with speech in the first week or two; adjustment visits fix pressure points",
+      "Start with soft foods cut into small pieces and chew on both sides at once to keep the denture balanced",
+      "Remove the denture at night to rest your gums, and store it in water or cleaning solution so it does not dry out",
+      "Brush the denture daily with a soft brush and non-abrasive cleaner, and brush your gums, tongue and any natural teeth",
+    ],
+    cost: "Denture cost depends on whether it is a complete or partial denture, the materials used for the base and teeth, and whether implants are part of the plan. Many PPO dental plans contribute toward dentures and some toward relines, with the share and any replacement interval set by the individual plan. We verify your benefits before treatment, provide a written estimate, and offer CareCredit financing.",
+    faqs: [
+      { q: "How long does it take to get dentures?", a: "A conventional denture usually takes four to six visits over several weeks, covering impressions, bite records, a wax try-in and delivery. If teeth must be extracted first, an immediate denture can be made beforehand so you leave with teeth in place." },
+      { q: "Will I be able to eat normally with dentures?", a: "Most people return to a varied diet after an adjustment period. Begin with soft foods, cut food into small pieces and chew on both sides. Very sticky or hard foods remain challenging, which is one reason some patients add implants." },
+      { q: "Should I sleep in my dentures?", a: "We generally recommend taking them out at night. Resting the gums reduces irritation and lowers the risk of fungal infection beneath the denture. Soak them overnight so the acrylic does not dry out and warp." },
+      { q: "How often do dentures need to be replaced?", a: "Dentures wear and the jaw ridge beneath them slowly changes shape, so most need relining every few years and replacement after many years of use. Looseness, sore spots, cracks or a changed facial appearance are signs it is time for an evaluation." },
+      { q: "What is the difference between a partial denture and a bridge?", a: "A bridge is cemented permanently to neighboring teeth or implants and stays in your mouth. A partial denture is removable, clips onto remaining teeth, can replace teeth in several places at once and is easier to add to if another tooth is lost." },
+      { q: "Can my loose denture be fixed?", a: "Often, yes. A reline refits the base to your current gum shape and can restore a snug fit. If the denture is worn or the ridge has changed a great deal, a new denture or implants to anchor the existing one may be the better path." },
+    ],
+  },
+
+  "root-canal-therapy": {
+    overview: [
+      "Root canal therapy treats the inside of a tooth. Beneath the enamel and dentin sits the pulp, a soft tissue of nerves and blood vessels that runs down through the roots in narrow canals. When bacteria reach the pulp through deep decay, a crack or a fracture, the tissue becomes inflamed and then infected, and the body cannot clear it on its own. Root canal therapy removes the diseased pulp, disinfects the canals and seals them.",
+      "The alternative to a root canal is usually extraction, and keeping a natural tooth has real advantages. Your own root preserves the surrounding bone, maintains your bite and spares you the cost and time of replacing the tooth with an implant or bridge. Because the pulp is removed, a treated tooth no longer senses hot and cold, but it still chews normally and can last for many years with a proper crown.",
+      "At Highlandtown Dental Group, root canals are performed by our general dentists and by an endodontist, a dentist who specializes in treating the inside of the tooth. CBCT 3D imaging lets us see the number and shape of the canals, the extent of any infection in the bone, and anatomy that a flat X-ray can miss, which is especially helpful for molars and for retreating a tooth that has had a root canal before.",
+    ],
+    optionsTitle: "Types of root canal treatment",
+    options: [
+      { title: "Conventional root canal therapy", text: "The infected pulp is removed through a small opening in the top of the tooth, the canals are cleaned, shaped and disinfected, and they are filled with a rubber-like material called gutta-percha before the opening is sealed." },
+      { title: "Endodontic retreatment", text: "If a previously treated tooth becomes painful or reinfected, the old filling material is removed, the canals are cleaned again and resealed. Many of these teeth can be saved a second time." },
+      { title: "Pulpotomy", text: "A partial pulp treatment in which only the inflamed tissue in the crown of the tooth is removed. It is used mostly on children's molars and sometimes as an emergency step to relieve pain." },
+      { title: "Apicoectomy", text: "A minor surgical procedure that removes the tip of the root and any infected tissue around it when a conventional root canal or retreatment cannot resolve the problem." },
+      { title: "Post and core buildup", text: "When little natural tooth remains after treatment, a post placed in the canal and a filling built up around it give the final crown something solid to hold onto." },
+    ],
+    candidates: [
+      "You have a toothache that lingers, throbs or wakes you at night",
+      "A tooth stays sensitive to hot or cold long after the food or drink is gone",
+      "Your gum is swollen or tender near one tooth, or you notice a pimple-like bump on it",
+      "A tooth has darkened compared with the ones beside it",
+      "An X-ray or CBCT scan shows infection at the tip of a root, even without pain",
+    ],
+    before: [
+      "Take your usual medications and eat a light meal unless we have told you otherwise",
+      "Tell us if you have a heart condition, a joint replacement or take blood thinners; some patients need special precautions",
+      "If you have been prescribed an antibiotic for swelling, take it as directed before your visit",
+      "Plan for the appointment to last an hour or more, since cleaning the canals is careful, detailed work",
+    ],
+    after: [
+      "Numbness lasts a few hours, so avoid chewing on that side until it wears off to protect your lip and tongue",
+      "Expect tenderness when biting for several days; over-the-counter pain relief is usually enough",
+      "Call us at 410-327-5488 if swelling increases, the temporary filling comes out, or pain gets worse instead of better",
+      "Schedule your crown within a few weeks; a tooth left uncovered after a root canal is at risk of fracturing",
+    ],
+    cost: "The cost of a root canal depends on which tooth is treated, since molars have more canals and take longer than front teeth, and on whether it is a first treatment or a retreatment. The crown that protects the tooth afterward has its own fee. Many PPO dental plans contribute toward endodontic treatment, and we verify your coverage and give you a written estimate first. CareCredit financing is available.",
+    faqs: [
+      { q: "Is a root canal painful?", a: "Modern root canal therapy is done under local anesthetic and most patients find it no more uncomfortable than having a filling. In most cases it relieves pain, because the inflamed nerve causing the toothache is removed. Tenderness for a few days afterward is normal." },
+      { q: "How long does a root canal take?", a: "A front tooth with a single canal can often be completed in one visit of about an hour. Molars with three or four canals may take longer or be split into two visits, especially if a large infection needs time to settle." },
+      { q: "Why do I need a crown after a root canal?", a: "A tooth that needs a root canal has usually lost a lot of structure to decay or a crack, and removing the pulp makes it more brittle. A crown holds the remaining tooth together and protects it from splitting under chewing forces." },
+      { q: "What happens if I do not get the root canal?", a: "Infection in the pulp does not heal on its own. It can spread into the bone around the root, form an abscess, cause facial swelling and eventually make the tooth impossible to save. Treating it early is simpler and keeps more options open." },
+      { q: "Can a root canal fail?", a: "Most treated teeth remain healthy for many years, but a tooth can become reinfected if a canal was missed, the seal leaks or a new crack develops. Retreatment or an apicoectomy can often save the tooth a second time." },
+      { q: "Will I see the endodontist or a general dentist?", a: "Both perform root canals. General dentists are trained in the procedure, and an endodontist focuses on treating the inside of the tooth, including complex cases such as retreatments and molars with unusual anatomy. Our team includes both, and we match your tooth to the right provider." },
+    ],
+  },
+};

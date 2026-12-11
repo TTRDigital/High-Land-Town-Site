@@ -14,7 +14,7 @@ export const details: Record<string, ServiceDetail> = {
       { title: "Implant-retained dentures", text: "A removable denture snaps onto a few implants, so it stops slipping and lets you chew with confidence." },
       { title: "Full-arch replacement", text: "A fixed set of teeth attached to several implants replaces every tooth in the upper or lower jaw and is only removed by a dentist." },
       { title: "Bone grafting", text: "If the jaw has thinned after tooth loss, a graft rebuilds enough bone to hold an implant securely. It is done before or at the time of placement." },
-      { title: "Same-day temporary teeth", text: "In suitable cases a temporary crown or bridge can be fitted on the day the implant is placed so you are never without a tooth. Suitability is decided case by case." },
+      { title: "Temporary teeth while you heal", text: "In suitable cases a temporary crown, bridge or denture covers the gap while the implant integrates, so you are not left without a tooth. Suitability is decided case by case." },
     ],
     candidates: [
       "You are missing one tooth, several teeth or all of your teeth",
