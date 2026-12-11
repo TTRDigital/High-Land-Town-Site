@@ -10,7 +10,7 @@ What remains is the practice's own material, every file **upscaled with Real-ESR
 
 | Asset | Live original | Now | Used where |
 |---|---|---|---|
-| Storefront on Eastern Ave | 771 × 746 | 1542 × 1492 (+ 1000 × 968 for phones) | Home hero (all breakpoints), About, Open Graph image, schema |
+| Storefront on Eastern Ave | 771 × 746 | 1542 × 1492 (+ 1000 × 968 for tablets, 640 × 619 for phones) | Home hero (all breakpoints), About, Open Graph image, schema |
 | `firstvisit_photo1` (dentist treating) | 500 × 644 | 1044 × 1344 (+ 835 × 1075 for phones and small slots) | Home "A new standard" band, Restorative hub + 6 restorative service pages, About "What to expect" |
 | `firstvisit_photo2` (team member at work) | 303 × 401 | 909 × 1203 | Home pillar "Care in Your Language", About "What to expect" |
 | `firstvisit_photo3` (team at the charting screen) | 303 × 236 | 909 × 708 | Home pillar "Planned Before We Begin", Technology hub + 4 technology service pages, About |

@@ -13,6 +13,7 @@ export function Hero() {
       <div className="relative aspect-[4/3] w-full sm:aspect-[16/9] lg:absolute lg:inset-0 lg:aspect-auto lg:h-full">
         <picture>
           <source media="(min-width: 641px)" srcSet="/images/office/storefront-1542.webp" width={1542} height={1492} />
+          <source media="(max-width: 480px)" srcSet="/images/office/storefront-640.webp" width={640} height={619} />
           <Image
             src="/images/office/storefront-1000.webp"
             alt={`${practice.name} on Eastern Avenue in Baltimore`}
