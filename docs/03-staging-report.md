@@ -59,4 +59,5 @@ See README "Placeholders to replace at signing". Short version: `lib/site.ts` (B
 7. **Tracking:** GA4 property access (`G-82XJ64Q8YF`), any Google Ads / Meta pixel IDs, call-tracking number if used.
 8. **Media:** the two Vimeo videos (hero 1030139959, office tour 1024544062) if they own them; any additional office/team photos. The site uses only the practice's own 9 photos, 4 portraits and 32 gallery images, each upscaled 2x–3x with Real-ESRGAN (general-x4v3) from the live site's small originals (no stock photography anywhere); more originals would still help.
 9. **Domain:** DNS access at launch, plus a 301 map confirmation (URLs are already identical).
-10. **Legal:** confirm privacy/cookie policy text and the "Your Privacy Choices" consent tool they want.
+10. **Service copy:** the cost paragraphs on the technology pages (CBCT, 3D impressions, iTero) describe how imaging is usually billed in general practice; confirm they match the office's own fee policy. Likewise the "endodontist or general dentist" note on the root canal page.
+11. **Legal:** confirm privacy/cookie policy text and the "Your Privacy Choices" consent tool they want.
